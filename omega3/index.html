@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오메가3 젤리 비교 정리본</title>
+<meta name="description" content="약사 엄마가 시중 오메가3 젤리 8종을 1알당 함량, 첨가물, 공구 가격까지 비교한 정리본">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onlpharm.github.io/omega3/">
+<meta property="og:image" content="https://onlpharm.github.io/omega3/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="구미형 오메가3 젤리, 어떻게 골라야 할까요?">
+<meta property="og:description" content="약사 엄마가 오메가3 젤리 8종을 1알당 함량, 첨가물, 공구 가격까지 비교했어요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* 레이아웃: 휴대폰 한 줄 세로 스크롤. 요약(고민별) → 기준 → 전체 표 → 제품별 → 추천 순서. */
+:root{
+  color-scheme: light;
+  --paper:#f4f7f1;
+  --card:#ffffff;
+  --ink:#17302a;
+  --ink-soft:#56675f;
+  --line:#dde5da;
+  --pick:#1d6a4d;
+  --pick-deep:#143f30;
+  --pick-tint:#e3f1e7;
+  --mark:#ffe17a;
+  --warn:#b9501a;
+  --warn-tint:#fdecdc;
+  --display:"Gowun Batang","Nanum Myeongjo","Apple SD Gothic Neo",serif;
+  --body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --r:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+section{padding:36px 0 8px;scroll-margin-top:8px}
+h1,h2,h3{font-family:var(--display);color:var(--pick-deep);text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,8vw,40px);line-height:1.4;letter-spacing:-.01em}
+h2{font-size:24px;line-height:1.35}
+h3{font-family:var(--body);font-size:17px;font-weight:700;color:var(--ink)}
+p{margin:0}
+strong{font-weight:700}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--pick);outline-offset:3px;border-radius:8px}
+.hl{color:var(--pick);text-decoration:underline wavy var(--mark);text-decoration-thickness:3px;text-underline-offset:8px}
+.lead{color:var(--ink-soft);font-size:15px;margin-top:6px}
+.stack{display:flex;flex-direction:column;gap:14px}
+
+/* 상단 */
+header{padding:36px 0 4px}
+.eyebrow{font-size:13px;font-weight:600;color:var(--pick);letter-spacing:.02em;margin-bottom:10px}
+header .stack{margin-top:18px}
+.notice{background:var(--pick-tint);border:1px solid #c9e2d1;border-radius:var(--r);padding:14px 16px;font-size:15px}
+.notice b{color:var(--pick)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav a{display:inline-block;padding:9px 15px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;font-weight:600;text-decoration:none}
+nav a.go{background:var(--pick);border-color:var(--pick);color:#fff}
+
+/* 고민별 카드 */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.card > p{font-size:14.5px;color:var(--ink-soft);margin-top:4px}
+.plist{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.plist li{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center}
+.badge{width:52px;height:52px;border-radius:12px;background:#fff;border:1px solid var(--line);object-fit:contain;padding:2px;display:block}
+.is-pick .badge{border-color:var(--pick);box-shadow:0 0 0 1px var(--pick)}
+.pname{font-weight:700;line-height:1.4}
+.pmeta{font-size:13.5px;color:var(--ink-soft);line-height:1.5;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--mark);font-size:11.5px;font-weight:700;color:var(--ink);vertical-align:2px;white-space:nowrap}
+
+/* 확인할 것 */
+.checks{list-style:none;margin:0;padding:0;counter-reset:c;display:flex;flex-direction:column;gap:12px}
+.checks li{counter-increment:c;display:grid;grid-template-columns:30px 1fr;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.checks li::before{content:counter(c);width:30px;height:30px;border-radius:50%;background:var(--pick-deep);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.checks p{font-size:14.5px;color:var(--ink-soft);margin-top:2px}
+
+/* 전체 표 */
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--ink-soft)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card);-webkit-overflow-scrolling:touch}
+table{border-collapse:separate;border-spacing:0;min-width:940px;width:100%;font-size:14px;line-height:1.5}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:var(--pick-deep);color:#fff;font-size:13px;font-weight:700;white-space:nowrap;border-bottom:0}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tbody th{font-weight:700}
+th:first-child{position:sticky;left:0;z-index:1;width:112px;min-width:112px;box-shadow:1px 0 0 var(--line)}
+tbody th:first-child{background:var(--card)}
+tr.is-pick td,tr.is-pick th:first-child{background:var(--pick-tint)}
+.timg{display:block;width:48px;height:48px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:2px;margin-bottom:6px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.num b{font-size:15px}
+.sub{display:block;font-size:12px;color:var(--ink-soft)}
+.low{color:var(--warn);font-weight:600}
+.best{color:var(--pick)}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.pill.ok{background:var(--pick-tint);color:var(--pick)}
+.pill.no{background:var(--warn-tint);color:var(--warn)}
+.pill.price{background:var(--paper);border:1px solid var(--line);color:var(--ink);font-variant-numeric:tabular-nums}
+.empty{color:#a3aea8}
+.todo{color:#a3aea8;font-size:13px}
+.sub.warn{color:var(--warn);font-weight:700}
+.say b.no{color:var(--warn);font-weight:700}
+.item.is-no{border-color:#f0c9a8}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;border-radius:14px;padding:15px 18px;line-height:1.4}
+.btn.line{background:var(--card);border:1px solid var(--pick);color:var(--pick)}
+.btn.solid{background:var(--mark);color:var(--ink)}
+.btn.kakao{background:var(--pick);color:#fff}
+
+/* 제품별 */
+.item .head{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center}
+.item .top{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap}
+.item .say{font-size:14.5px;color:var(--ink-soft);margin-top:6px}
+.item dl{margin:14px 0 0;display:grid;grid-template-columns:52px 1fr;gap:8px 12px;font-size:14px}
+.item dt{color:var(--ink-soft);font-weight:600}
+.item dd{margin:0}
+mark{background:var(--warn-tint);color:var(--warn);font-weight:600;border-radius:4px;padding:0 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+details{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--pick)}
+details p{font-size:13.5px;line-height:1.75;color:var(--ink-soft);margin-top:8px}
+details p strong{color:var(--ink)}
+.item.is-pick{border-color:var(--pick);box-shadow:0 0 0 1px var(--pick)}
+
+/* 추천 */
+.pick{background:var(--pick-deep);color:#fff;border-radius:22px;padding:26px 20px}
+.pick .eyebrow{color:var(--mark)}
+.pick h2{color:#fff}
+.pick p{color:#d9e7df}
+.pick p b{color:#fff}
+.specs{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.specs div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px}
+.specs dt{font-size:12px;color:#b9d0c4}
+.specs dd{margin:0;font-weight:700;font-size:15px;line-height:1.4;font-variant-numeric:tabular-nums}
+.specs .wide{grid-column:1/-1}
+.until{font-size:14px;text-align:center}
+
+footer{padding:36px 0 56px}
+footer .card p{color:var(--ink);font-size:15px}
+.sign{margin-top:22px;font-size:13px;color:var(--ink-soft);text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">약사 엄마 정리본 · 오메가3 젤리</p>
+  <h1>구미형 오메가3 젤리,<br><span class="hl">어떻게 골라야 할까요?</span></h1>
+  <div class="stack">
+    <p>오메가3 비려서 잘 못 먹는 친구들은, <strong>에멀젼 젤리 형태의 오메가3</strong>가 정말 훌륭한 대안이 될 수 있어요!</p>
+    <p>그런데 <strong>제품도 많고, 비슷해 보여서</strong> 어떤 제품 골라야 할지 어려우시죠. 그래서 <strong>제가 대신 비교해</strong> 보았습니다:) 멀리서 보면, 다 비슷해 보일 수 있어요. <strong>자세히 보시면, 다릅니다</strong> 🤔</p>
+    <p>시중에서 찾을 수 있는 <strong>오메가3 젤리 (에멀젼 구미 형태) 제품</strong>들, 제가 대신 꼼꼼히 정리해 봤어요. <strong>1알당 함량</strong>부터, <strong>첨가물</strong>, <strong>공구 가격</strong>까지.</p>
+    <div class="notice">
+      <p>그 중에서, <strong>약사 엄마</strong>가 <strong>꼼꼼히 비교하고 추천</strong> 드리는 제품은 <b>‘뮴 오메가3’</b>입니다. 👍<br>뮴 오메가3 공동구매는 <b>11/25(수)까지</b> 진행됩니다.</p>
+      <a class="btn kakao" style="margin-top:12px;text-wrap:balance" href="https://onlon.kr/surl/P/65" target="_blank" rel="noopener">첨가물은 적은데, 진짜 맛있고, 가격은 가장 합리적인! 뮴 보러가기:)</a>
+    </div>
+  </div>
+  <nav aria-label="바로가기">
+    <a href="#find">고민별로 찾기</a>
+    <a href="#check">확인할 것</a>
+    <a href="#compare">한눈에 비교</a>
+    <a href="#detail">첨가물 자세히</a>
+    <a class="go" href="#pick">약사 엄마의 추천</a>
+  </nav>
+</header>
+
+<section id="find">
+  <h2>고민별로 찾기</h2>
+  <p class="lead">우리 아이와 가까운 고민부터 보세요.</p>
+  <div class="stack" style="margin-top:18px">
+
+    <div class="card">
+      <h3>1알로 넉넉하게, 첨가물도 적었으면 해요</h3>
+      <p>1알에 EPA+DHA가 500mg 이상이고 첨가물이 적은 편인 제품이에요. 500mg당 최저가가 낮은 순이에요.</p>
+      <ul class="plist">
+        <li class="is-pick"><img class="badge" src="img/mium.jpg" alt="뮴 오메가3 제품 사진" width="52" height="52"><div><div class="pname">뮴 오메가3<span class="tag">약사 엄마 추천</span></div><div class="pmeta">510mg · 500mg당 569~636원 (공구가)</div></div></li>
+        <li><img class="badge" src="img/mega.jpg" alt="메가 제품 사진" width="52" height="52"><div><div class="pname">메가</div><div class="pmeta">590mg · 500mg당 720~814원 (공구가)</div></div></li>
+        <li><img class="badge" src="img/gooding.jpg" alt="구딩 똑키즈 제품 사진" width="52" height="52"><div><div class="pname">구딩 똑키즈</div><div class="pmeta">509mg · 500mg당 810원 (최다구성)</div></div></li>
+        <li><img class="badge" src="img/awesome.jpg" alt="어썸 키즈 제품 사진" width="52" height="52"><div><div class="pname">어썸 키즈</div><div class="pmeta">589mg · 500mg당 842~860원 (공구가)</div></div></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>매일 먹일 거라 가격이 중요해요</h3>
+      <p>500mg당 최저가가 낮은 순으로 4개예요. 모두 공구가 기준이에요.</p>
+      <ul class="plist">
+        <li class="is-pick"><img class="badge" src="img/mium.jpg" alt="뮴 오메가3 제품 사진" width="52" height="52"><div><div class="pname">뮴 오메가3<span class="tag">약사 엄마 추천</span></div><div class="pmeta">500mg당 569~636원</div></div></li>
+        <li><img class="badge" src="img/mega.jpg" alt="메가 제품 사진" width="52" height="52"><div><div class="pname">메가</div><div class="pmeta">500mg당 720~814원</div></div></li>
+        <li><img class="badge" src="img/kidsten.jpg" alt="키즈텐 제품 사진" width="52" height="52"><div><div class="pname">키즈텐</div><div class="pmeta">500mg당 769~923원</div></div></li>
+        <li><img class="badge" src="img/dambaek.jpg" alt="담백하루 키즈 제품 사진" width="52" height="52"><div><div class="pname">담백하루 키즈</div><div class="pmeta">500mg당 794~819원</div></div></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>비타민도 같이 먹이고 싶어요</h3>
+      <p>비타민D, E, A가 함께 든 제품이에요. 다른 영양제를 먹고 있다면 총 함량을 확인하세요.</p>
+      <ul class="plist">
+        <li><img class="badge" src="img/awesome.jpg" alt="어썸 키즈 제품 사진" width="52" height="52"><div><div class="pname">어썸 키즈</div><div class="pmeta">비타민D 400IU · 비타민E 3.3mg a-TE</div></div></li>
+        <li><img class="badge" src="img/dambaek.jpg" alt="담백하루 키즈 제품 사진" width="52" height="52"><div><div class="pname">담백하루 키즈</div><div class="pmeta">비타민D 200IU · 비타민E 5.5mg a-TE</div></div></li>
+        <li><img class="badge" src="img/kidsten.jpg" alt="키즈텐 제품 사진" width="52" height="52"><div><div class="pname">키즈텐</div><div class="pmeta">비타민D 200IU · 비타민E 5.5mg a-TE</div></div></li>
+        <li><img class="badge" src="img/mega.jpg" alt="메가 제품 사진" width="52" height="52"><div><div class="pname">메가</div><div class="pmeta">비타민D 400IU</div></div></li>
+        <li><img class="badge" src="img/nutkids.jpg" alt="뉴트키즈 제품 사진" width="52" height="52"><div><div class="pname">뉴트키즈</div><div class="pmeta">비타민D 200IU · 비타민A 150ug RAE · 비타민E 7.5mg a-TE</div></div></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section id="check">
+  <h2>표 볼 때 확인할 것 4가지</h2>
+  <p class="lead">아래 비교표는 이 기준으로 정리했어요.</p>
+  <ol class="checks" style="margin-top:18px">
+    <li><div><h3>1알당 EPA+DHA 함량</h3><p>1알에 500mg 이상을 추천해요.</p></div></li>
+    <li><div><h3>500mg당 가격</h3><p>통 가격이 아니라 500mg당 가격으로 맞췄어요. 구성에 따라 편차가 있으니 확인하세요.</p></div></li>
+    <li><div><h3>추가 영양소</h3><p>비타민D, E, A 등이 포함된 다른 영양제를 먹고 있다면 총 함량을 확인해야 해요.</p></div></li>
+    <li><div><h3>첨가물</h3><p>혹시 아이에게 알러지가 있다면 관련 성분이 들어 있지 않은지 확인해야 해요.</p></div></li>
+  </ol>
+</section>
+
+<section id="compare">
+  <h2>한눈에 비교</h2>
+  <p class="lead">표를 오른쪽으로 넘기면서 보시면 됩니다 →</p>
+  <div class="stack" style="margin-top:14px">
+    <p class="legend">
+      <span><span class="sw" style="background:var(--pick-tint);border:1px solid #c9e2d1"></span>약사 엄마 추천 제품</span>
+      <span><span class="sw" style="background:var(--warn-tint);border:1px solid #f3cfae"></span>한 번 더 확인할 부분</span>
+    </p>
+    <div class="scroll" tabindex="0" role="region" aria-label="오메가3 젤리 8종 비교표">
+      <table>
+        <thead>
+          <tr><th>제품</th><th>1알당 EPA+DHA</th><th>500mg당 가격</th><th>원료사</th><th>제조사</th><th>국제인증</th><th>추가 영양소</th><th>맛</th><th>첨가물</th></tr>
+        </thead>
+        <tbody>
+          <tr class="is-pick">
+            <th><img class="timg" src="img/mium.jpg" alt="" width="48" height="48">뮴</th>
+            <td class="num"><b>510</b>mg</td>
+            <td class="num"><b class="best">569~636원</b><span class="sub">공구가</span></td>
+            <td>Epax</td><td>VITUX</td><td>GOED</td>
+            <td class="empty">–</td>
+            <td>오렌지(텐텐맛)</td>
+            <td><span class="pill ok">적은 편</span></td>
+          </tr>
+          <tr>
+            <th><img class="timg" src="img/awesome.jpg" alt="" width="48" height="48">어썸 키즈</th>
+            <td class="num"><b>589</b>mg</td>
+            <td class="num"><b>842~860원</b><span class="sub">공구가</span></td>
+            <td>Epax로 추정<span class="sub">상세페이지 확인 안됨</span></td><td>VITUX</td><td>GOED</td>
+            <td>비타민D 400IU<br>비타민E 3.3mg a-TE</td>
+            <td>오렌지</td>
+            <td><span class="pill ok">적은 편</span></td>
+          </tr>
+          <tr>
+            <th><img class="timg" src="img/dambaek.jpg" alt="" width="48" height="48">담백하루 키즈</th>
+            <td class="num"><span class="low">300mg</span></td>
+            <td class="num"><b>794~819원</b><span class="sub">공구가</span></td>
+            <td>AlaskOmega</td><td>알피바이오</td><td>GOED, IFOS</td>
+            <td>비타민D 200IU<br>비타민E 5.5mg a-TE</td>
+            <td>오렌지</td>
+            <td><span class="pill no">적지 않음</span></td>
+          </tr>
+          <tr>
+            <th><img class="timg" src="img/gooding.jpg" alt="" width="48" height="48">구딩 똑키즈</th>
+            <td class="num"><b>509</b>mg</td>
+            <td class="num"><b>810원</b><span class="sub">최다구성</span></td>
+            <td>Epax로 추정<span class="sub">상세페이지 확인 안됨</span></td><td>VITUX</td><td>GOED</td>
+            <td class="empty">–</td>
+            <td>레몬 오렌지</td>
+            <td><span class="pill ok">적은 편</span></td>
+          </tr>
+          <tr>
+            <th><img class="timg" src="img/kidsten.jpg" alt="" width="48" height="48">키즈텐</th>
+            <td class="num"><span class="low">300mg</span></td>
+            <td class="num"><b>769~923원</b><span class="sub">공구가</span></td>
+            <td>AlaskOmega</td><td>알피바이오</td><td>GOED</td>
+            <td>비타민D 200IU<br>비타민E 5.5mg a-TE</td>
+            <td>레몬</td>
+            <td><span class="pill no">적지 않음</span></td>
+          </tr>
+          <tr>
+            <th><img class="timg" src="img/mega.jpg" alt="" width="48" height="48">메가</th>
+            <td class="num"><b>590</b>mg</td>
+            <td class="num"><b>720~814원</b><span class="sub">공구가</span></td>
+            <td>Epax로 추정<span class="sub">상세페이지 확인 안됨</span></td><td>VITUX</td><td>GOED</td>
+            <td>비타민D 400IU</td>
+            <td>오렌지 망고</td>
+            <td><span class="pill ok">적은 편</span></td>
+          </tr>
+          <tr>
+            <th><img class="timg" src="img/nutkids.jpg" alt="" width="48" height="48">뉴트키즈</th>
+            <td class="num"><span class="low">325mg</span></td>
+            <td class="num"><b>869~1,109원</b><span class="sub">공구가</span></td>
+            <td>AlaskOmega</td><td>알피바이오</td><td>GOED</td>
+            <td>비타민D 200IU<br>비타민A 150ug RAE<br>비타민E 7.5mg a-TE</td>
+            <td class="empty">–</td>
+            <td><span class="pill no">적지 않음</span></td>
+          </tr>
+          <tr>
+            <th><img class="timg" src="img/allvegan.jpg" alt="" width="48" height="48">올비건</th>
+            <td class="num"><span class="low">300mg</span><br><span class="pill no" style="margin-top:6px">EPA 없이 DHA만</span></td>
+            <td class="num"><b>1,933~2,194원</b><span class="sub">공구가</span></td>
+            <td>Polaris</td><td>VITUX</td><td>GOED, 비건 인증</td>
+            <td class="empty">–</td>
+            <td>과일맛</td>
+            <td><span class="pill no">적지 않음</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="detail">
+  <h2>제품별 한줄평과 첨가물</h2>
+  <p class="lead">감미료, 향료, 색소, 알러지 표시를 나눠 적었어요. <mark>이렇게 표시한 성분</mark>은 한 번 더 확인해 보세요.</p>
+  <div class="stack" style="margin-top:18px">
+
+    <article class="card item is-pick">
+      <div class="head"><img class="badge" src="img/mium.jpg" alt="뮴 오메가3 제품 사진" width="52" height="52"><div class="top"><h3>뮴 오메가3</h3><span class="tag" style="margin-left:0">약사 엄마 추천</span><span class="pill ok">첨가물 적은 편</span><span class="pill price">500mg당 569~636원 · 공구가</span></div></div>
+      <p class="say">원료, 함량, 첨가물, 맛 특히 가격까지 가장 추천 드립니다.</p>
+      <dl>
+        <dt>감미료</dt><dd>자일리톨, 스테비올배당체, 소비톨</dd>
+        <dt>향료</dt><dd>천연향료(투티푸르티)</dd>
+        <dt>색소</dt><dd>파프리카 추출색소</dd>
+        <dt>알러지</dt><dd>라벨에 표시된 알레르기 유발 원료 없음</dd>
+      </dl>
+      <details><summary>전체 원재료 보기</summary>
+        <p>정제어유(멸치), 자일리톨, 정제수, D-소비톨, 젤라틴(어류), 구연산삼나트륨, 천연향료(투티푸르티향), 아라비아검, DL-사과산, 비타민C, 스테비올배당체, 파프리카추출색소</p>
+      </details>
+    </article>
+
+    <article class="card item">
+      <div class="head"><img class="badge" src="img/awesome.jpg" alt="어썸 키즈 제품 사진" width="52" height="52"><div class="top"><h3>어썸 키즈</h3><span class="pill ok">첨가물 적은 편</span><span class="pill price">500mg당 842~860원 · 공구가</span></div></div>
+      <p class="say">비타민D, E도 같이 먹이고 싶다면. 가격은 높은 편.</p>
+      <dl>
+        <dt>감미료</dt><dd>자일리톨, 스테비올배당체, 소비톨</dd>
+        <dt>향료</dt><dd>천연향료(패션후르츠)</dd>
+        <dt>색소</dt><dd>파프리카 추출색소</dd>
+        <dt>알러지</dt><dd><mark>대두</mark> 함유</dd>
+      </dl>
+      <details><summary>전체 원재료 보기</summary>
+        <p>정제어유(멸치, 정어리), D-α 토코페롤, 비타민D3, 자일리톨(감미료), 정제수, D-소비톨, 젤라틴(어류), 구연산삼나트륨, 천연향(레몬라임), 아라비아검, DL-사과산, 천연향(패션푸르트), 비타민C(아스코르브산), 스테비올배당체, 파프리카추출색소</p>
+        <p>대두 함유</p>
+      </details>
+    </article>
+
+    <article class="card item">
+      <div class="head"><img class="badge" src="img/dambaek.jpg" alt="담백하루 키즈 제품 사진" width="52" height="52"><div class="top"><h3>담백하루 키즈</h3><span class="pill no">첨가물 적지 않음</span><span class="pill price">500mg당 794~819원 · 공구가</span></div></div>
+      <p class="say">비타민D, E도 같이 먹이고 싶다면. 함량 대비 가격이 높은 편. 첨가물 적지 않은 편.</p>
+      <dl>
+        <dt>감미료</dt><dd>자일리톨, 프락토올리고당, 효소처리 스테비아, <mark>수크랄로스</mark></dd>
+        <dt>향료</dt><dd>트로피칼향, 레몬라임향</dd>
+        <dt>색소</dt><dd>토마토 색소</dd>
+        <dt>알러지</dt><dd><mark>대두, 돼지고기, 토마토</mark> 함유</dd>
+      </dl>
+      <details><summary>전체 원재료 보기</summary>
+        <p>EPA 및 DHA 함유 유지(정제어유, 토코페롤 혼합형 / 미국산), dl-α-토코페롤, 비타민D3혼합제제(비타민D3, 중쇄중성지방산오일, 비타민E), 비타민E혼합제제(dl-α-토코페릴아세테이트, 포도당시럽분말, 변성전분, 이산화규소), 자일리톨(감미료), 정제수, 프락토올리고당, 젤라틴(돈피), 대두레시틴, 효소처리스테비아(감미료), 무수구연산, 트로피칼향, DL-사과산, 구연산삼나트륨, 토마토색소, 레몬라임향, <mark>수크랄로스(감미료)</mark></p>
+        <p>대두, 돼지고기, 토마토 함유</p>
+      </details>
+    </article>
+
+    <article class="card item">
+      <div class="head"><img class="badge" src="img/gooding.jpg" alt="구딩 똑키즈 제품 사진" width="52" height="52"><div class="top"><h3>구딩 똑키즈</h3><span class="pill ok">첨가물 적은 편</span><span class="pill price">500mg당 810원 · 최다구성</span></div></div>
+      <p class="say">공구 하지 않음. 비슷한 스펙의 제품을 공구로 더 저렴하게 구매할 수 있다면 큰 이점은 없는 듯.</p>
+      <dl>
+        <dt>감미료</dt><dd>자일리톨, 소비톨, 스테비올배당체</dd>
+        <dt>향료</dt><dd>천연향료(레몬, 오렌지, 딸기)</dd>
+        <dt>색소</dt><dd>파프리카 추출색소</dd>
+        <dt>알러지</dt><dd><mark>대두, 고등어</mark> 함유</dd>
+      </dl>
+      <details><summary>전체 원재료 보기</summary>
+        <p>정제어유[멸치, 정어리, 고등어, d-토코페롤(혼합형)], 정제수, 자일리톨(감미료), D-소비톨(감미료), 젤라틴(어류), 구연산삼나트륨, 아라비아검, DL-사과산, 천연향료(레몬향, 오렌지향, 딸기향), 파프리카추출색소, 스테비올배당체(감미료), 글리세린지방산에스테르, 카놀라유</p>
+        <p>대두, 고등어 함유</p>
+      </details>
+    </article>
+
+    <article class="card item">
+      <div class="head"><img class="badge" src="img/kidsten.jpg" alt="키즈텐 제품 사진" width="52" height="52"><div class="top"><h3>키즈텐</h3><span class="pill no">첨가물 적지 않음</span><span class="pill price">500mg당 769~923원 · 공구가</span></div></div>
+      <p class="say">비타민D, E도 같이 먹이고 싶다면. 함량 대비 가격이 높은 편. 첨가물 적지 않은 편.</p>
+      <dl>
+        <dt>감미료</dt><dd>자일리톨, 프락토올리고당, 효소처리스테비아, <mark>수크랄로스</mark></dd>
+        <dt>향료</dt><dd>레몬파우더, 트로피칼향, 레몬라임향, 천연인핸서향</dd>
+        <dt>색소</dt><dd>코치닐 혼합색소혼합제제</dd>
+        <dt>알러지</dt><dd><mark>대두, 돼지고기</mark> 함유</dd>
+      </dl>
+      <details><summary>전체 원재료 보기</summary>
+        <p>EPA 및 DHA 함유 유지(정제어유, 토코페롤 혼합형 / 미국산), d-α-토코페롤, 비타민D3혼합제제(비타민D3, 중쇄중성지방산오일, 비타민E), 자일리톨 25.27%, 정제수, 젤라틴(돈피), 프락토올리고당, 대두레시틴, 무수구연산, 효소처리스테비아, 레몬파우더(영국산), DL-사과산, 구연산삼나트륨, 알파시클로덱스트린, 트로피칼향, 코치닐혼합색소혼합제제{치자황색소, 덱스트린, 레드 칼라혼합제제(코치닐추출색소, 덱스트린, 적양배추색소)}, 레몬라임향, 천연인핸서향, <mark>수크랄로스(감미료)</mark></p>
+        <p>대두, 돼지고기 함유</p>
+      </details>
+    </article>
+
+    <article class="card item">
+      <div class="head"><img class="badge" src="img/mega.jpg" alt="메가 제품 사진" width="52" height="52"><div class="top"><h3>메가</h3><span class="pill ok">첨가물 적은 편</span><span class="pill price">500mg당 720~814원 · 공구가</span></div></div>
+      <p class="say">비타민D도 같이 먹이고 싶다면. 가격 낮지 않은 편.</p>
+      <dl>
+        <dt>감미료</dt><dd>자일리톨, 에리스리톨, 스테비올배당체</dd>
+        <dt>향료</dt><dd>천연향료(오렌지향, 레몬향, 패션프루츠향)</dd>
+        <dt>색소</dt><dd>파프리카 추출색소</dd>
+        <dt>알러지</dt><dd><mark>대두</mark> 함유</dd>
+      </dl>
+      <details><summary>전체 원재료 보기</summary>
+        <p>정제어유[(멸치, 정어리, d-토코페롤(혼합형)], 비타민D3혼합제제(비타민D3, 가공유지, 비타민E), 정제수, 자일리톨, 젤라틴(어류), 에리스리톨, 글리세린, 구연산삼나트륨, 아라비아검, 구연산, 레몬향(천연향료), 오렌지향(천연향료), 패션푸르츠향(천연향료), 비타민C, 파프리카추출색소, 스테비올배당체, 가공유지, 유채유</p>
+        <p>대두 함유</p>
+      </details>
+    </article>
+
+    <article class="card item">
+      <div class="head"><img class="badge" src="img/nutkids.jpg" alt="뉴트키즈 제품 사진" width="52" height="52"><div class="top"><h3>뉴트키즈</h3><span class="pill no">첨가물 적지 않음</span><span class="pill price">500mg당 869~1,109원 · 공구가</span></div></div>
+      <p class="say">비타민A, D, E도 같이 먹이고 싶다면. 함량 대비 가격이 높은 편. 첨가물 적지 않은 편.</p>
+      <dl>
+        <dt>감미료</dt><dd>자일리톨, 프락토올리고당, 스테비올배당체, <mark>수크랄로스</mark></dd>
+        <dt>향료</dt><dd>레몬라임향, 천연레몬향</dd>
+        <dt>색소</dt><dd>코치닐 혼합색소혼합제제</dd>
+        <dt>알러지</dt><dd><mark>대두, 돼지고기, 복숭아, 땅콩</mark> 함유</dd>
+      </dl>
+      <details><summary>전체 원재료 보기</summary>
+        <p>EPA 및 DHA 함유 유지[정제어유, d-토코페롤(혼합형)/미국산], d-α-토코페롤, 비타민E혼합제제분말(dl-α-토코페릴 아세테이트, 포도당시럽분말, 변성전분, 이산화규소), 비타민A혼합제제(레티닐팔미트산염, 땅콩오일, dl-α-토코페롤), 비타민D3혼합제제[비타민D3, 가공유지(팜유), 비타민E], 자일리톨(감미료), 정제수, 프락토올리고당, 젤라틴(돈피), 대두레시틴, 스테비올배당체(감미료), 무수구연산, 레몬라임향, 구연산삼나트륨, 천연레몬향, 레몬과즙분말[레몬과즙(미국산)], 라임농축분말[라임농축액(이탈리아산)], 코치닐혼합색소혼합제제[치자황색소, 덱스트린, 혼합제제(코치닐추출색소, 덱스트린, 적양배추색소)], DL-사과산, 패션후르츠맛분말, <mark>수크랄로스(감미료)</mark>, 블루베리추출분말, 빌베리추출분말, 야채과일혼합분말</p>
+        <p>대두, 돼지고기, 복숭아, 땅콩 함유</p>
+      </details>
+    </article>
+
+    <article class="card item is-no">
+      <div class="head"><img class="badge" src="img/allvegan.jpg" alt="올비건 오메가3 제품 사진" width="52" height="52"><div class="top"><h3>올비건 오메가3</h3><span class="pill no">DHA만 함유 · 추천하지 않음</span><span class="pill no">첨가물 적지 않음</span><span class="pill price">500mg당 1,933~2,194원 · 공구가</span></div></div>
+      <p class="say"><b class="no">EPA 없이 DHA만 들어 있어서 추천 드리지 않습니다.</b> 함량 대비 가격도 높은 편.</p>
+      <dl>
+        <dt>감미료</dt><dd>자일리톨, 소비톨, 스테비올배당체</dd>
+        <dt>향료</dt><dd>천연향료(레몬향, 오렌지향, 패션프루트향)</dd>
+        <dt>색소</dt><dd>베타카로틴</dd>
+        <dt>알러지</dt><dd>라벨에 표시된 알레르기 유발 원료 없음</dd>
+      </dl>
+      <details><summary>전체 원재료 보기</summary>
+        <p>EPA 및 DHA 함유유지(프랑스산/스키조키트리움(조류)추출유지, 로즈마리추출물, d-토코페롤(혼합형), L-아스코빌팔미테이트(산화방지제)), 자일리톨(감미료), 정제수, D-소비톨(감미료), 감귤펙틴, 구연산삼나트륨, DL-사과산, 레몬향(천연향료), 오렌지향(천연향료), 패션프루트향(천연향료), 비타민C, 해바라기레시틴, 구연산삼칼슘, 스테비올배당체(감미료), 베타카로틴, MCT오일, 유채씨유</p>
+      </details>
+    </article>
+
+  </div>
+</section>
+
+<section id="pick">
+  <div class="pick stack">
+    <div>
+      <p class="eyebrow">약사 엄마의 추천</p>
+      <h2>품질도, 가격도 놓치지 않은 합리적 선택, 뮴 오메가3</h2>
+    </div>
+    <p><b>프리미엄 원료사, 제조사</b>에, <b>첨가물도 적은</b>데, <b>공구가격 정말 합리적</b>이에요! 오메가3 젤리 알아보셨던 분들이라면, 이 가격이 얼마나 좋은 지 단 번에 아실겁니다!</p>
+    <dl class="specs">
+      <div><dt>1알당 EPA+DHA</dt><dd>510mg</dd></div>
+      <div><dt>500mg당 가격 (공구가)</dt><dd>569~636원</dd></div>
+      <div><dt>원료사</dt><dd>Epax</dd></div>
+      <div><dt>제조사</dt><dd>VITUX</dd></div>
+      <div><dt>국제인증</dt><dd>GOED</dd></div>
+      <div><dt>맛</dt><dd>오렌지(텐텐맛)</dd></div>
+      <div class="wide"><dt>첨가물</dt><dd>적은 편</dd></div>
+    </dl>
+    <a class="btn solid" style="text-wrap:balance" href="https://onlon.kr/surl/P/65" target="_blank" rel="noopener">첨가물은 적은데, 진짜 맛있고, 가격은 가장 합리적인! 뮴 보러가기:)</a>
+    <p class="until">뮴 오메가3 공동구매는 <b>11/25(수)까지</b> 진행됩니다 ❤</p>
+  </div>
+</section>
+
+<footer>
+  <div class="card stack">
+    <h3>더 궁금한 점이 있다면</h3>
+    <p>정리본에서 더 궁금한 내용이 있으시거나, 건강 영양 상담이 필요하시다면 아래 버튼을 눌러 카톡채널로 오시면 됩니다 😊 DM은 누락이 많습니다 😭</p>
+    <a class="btn kakao" href="https://pf.kakao.com/_zlIPn/chat" target="_blank" rel="noopener">카톡채널로 문의하기</a>
+  </div>
+  <p class="sign">약사 엄마의 오메가3 젤리 정리본</p>
+</footer>
+
+</div>
+</body>
+</html>
