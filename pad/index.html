@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>생리대 비교 정리본</title>
+<meta name="description" content="약사 엄마가 많이 팔리는 생리대 34종을 피부에 닿는 면, 흡수체, 통기성, 피부자극 시험까지 비교한 정리본">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onlpharm.github.io/pad/">
+<meta property="og:image" content="https://onlpharm.github.io/pad/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="순면 생리대, 속까지 따져 보셨나요?">
+<meta property="og:description" content="약사 엄마가 생리대 34종을 겉·날개·흡수체·통기성·피부자극 시험까지 비교했어요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+/* 레이아웃: 휴대폰 한 줄 세로 스크롤. 요약(고민별) → 기준 → 전체 표 → 제품별 → 추천 순서. */
+:root{
+  color-scheme: light;
+  --paper:#effaf6;
+  --card:#ffffff;
+  --ink:#123a35;
+  --ink-soft:#4f6b66;
+  --line:#d3ebe4;
+  --pick:#0b7a6a;
+  --pick-deep:#0b4f47;
+  --pick-tint:#dcf4ed;
+  --mark:#ffe17a;
+  --warn:#b9501a;
+  --warn-tint:#fdecdc;
+  --display:"Gowun Batang","Nanum Myeongjo","Apple SD Gothic Neo",serif;
+  --body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --r:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+section{padding:30px 0 4px;scroll-margin-top:8px}
+h1,h2,h3{font-family:var(--display);color:var(--pick-deep);text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,8vw,40px);line-height:1.4;letter-spacing:-.01em}
+h2{font-size:24px;line-height:1.35}
+h3{font-family:var(--body);font-size:17px;font-weight:700;color:var(--ink)}
+p{margin:0}
+strong{font-weight:700}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--pick);outline-offset:3px;border-radius:8px}
+.hl{color:var(--pick);text-decoration:underline wavy var(--mark);text-decoration-thickness:3px;text-underline-offset:8px}
+.lead{color:var(--ink-soft);font-size:15px;margin-top:6px}
+.stack{display:flex;flex-direction:column;gap:14px}
+
+/* 상단 */
+header{padding:28px 0 4px}
+.eyebrow{font-size:13px;font-weight:600;color:var(--pick);letter-spacing:.02em;margin-bottom:10px}
+header .stack{margin-top:18px}
+.notice{background:var(--pick-tint);border:1px solid #bfe6db;border-radius:var(--r);padding:14px 16px;font-size:15px}
+.notice b{color:var(--pick)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav a{display:inline-block;padding:9px 15px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;font-weight:600;text-decoration:none}
+nav a.go{background:var(--pick);border-color:var(--pick);color:#fff}
+
+/* 고민별 카드 */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.card > p{font-size:14.5px;color:var(--ink-soft);margin-top:4px}
+.plist{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.plist li{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center}
+.badge{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:22px;line-height:1}
+.is-pick .badge{border-color:var(--pick);box-shadow:0 0 0 1px var(--pick)}
+.pname{font-weight:700;line-height:1.4}
+.pmeta{font-size:13.5px;color:var(--ink-soft);line-height:1.5;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--mark);font-size:11.5px;font-weight:700;color:var(--ink);vertical-align:2px;white-space:nowrap}
+
+/* 확인할 것 */
+.checks{list-style:none;margin:0;padding:0;counter-reset:c;display:flex;flex-direction:column;gap:12px}
+.checks li{counter-increment:c;display:grid;grid-template-columns:30px 1fr;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.checks li::before{content:counter(c);width:30px;height:30px;border-radius:50%;background:var(--pick-deep);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.checks p{font-size:14.5px;color:var(--ink-soft);margin-top:2px}
+
+/* 전체 표 */
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--ink-soft)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card);-webkit-overflow-scrolling:touch}
+table{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;font-size:14px;line-height:1.45}
+th,td{padding:10px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:var(--pick-deep);color:#fff;font-size:13px;font-weight:700;white-space:nowrap;border-bottom:0}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tbody th{font-weight:700}
+
+tbody th:first-child{background:var(--card)}
+tr.is-pick td,tr.is-pick th:first-child{background:var(--pick-tint)}
+.timg{display:block;width:48px;height:48px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:2px;margin-bottom:6px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.num b{font-size:15px}
+.sub{display:block;font-size:12px;color:var(--ink-soft)}
+.low{color:var(--warn);font-weight:600}
+.best{color:var(--pick)}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.pill.ok{background:var(--pick-tint);color:var(--pick)}
+.pill.no{background:var(--warn-tint);color:var(--warn)}
+.pill.price{background:var(--paper);border:1px solid var(--line);color:var(--ink);font-variant-numeric:tabular-nums}
+.empty{color:#a3aea8}
+.todo{color:#a3aea8;font-size:13px}
+.sub.warn{color:var(--warn);font-weight:700}
+.say b.no{color:var(--warn);font-weight:700}
+.item.is-no{border-color:#f0c9a8}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;border-radius:14px;padding:15px 18px;line-height:1.4}
+.btn.line{background:var(--card);border:1px solid var(--pick);color:var(--pick)}
+.btn.solid{background:var(--mark);color:var(--ink)}
+.btn.kakao{background:var(--pick);color:#fff}
+
+/* 제품별 */
+.item .head{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center}
+.item .top{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap}
+.item .say{font-size:14.5px;color:var(--ink-soft);margin-top:6px}
+.item dl{margin:12px 0 0;display:grid;grid-template-columns:68px 1fr;gap:8px 12px;font-size:14px}
+.item dt{color:var(--ink-soft);font-weight:600}
+.item dd{margin:0}
+mark{background:var(--warn-tint);color:var(--warn);font-weight:600;border-radius:4px;padding:0 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+details{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--pick)}
+details p{font-size:13.5px;line-height:1.75;color:var(--ink-soft);margin-top:8px}
+details p strong{color:var(--ink)}
+.item.is-pick{border-color:var(--pick);box-shadow:0 0 0 1px var(--pick)}
+
+/* 추천 */
+.pick{background:var(--pick-deep);color:#fff;border-radius:22px;padding:26px 20px}
+.pick .eyebrow{color:var(--mark)}
+.pick h2{color:#fff}
+.pick p{color:#d3eee7}
+.pick p b{color:#fff}
+.specs{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.specs div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px}
+.specs dt{font-size:12px;color:#a9d6cb}
+.specs dd{margin:0;font-weight:700;font-size:15px;line-height:1.4;font-variant-numeric:tabular-nums}
+.specs .wide{grid-column:1/-1}
+.until{font-size:14px;text-align:center}
+
+footer{padding:36px 0 56px}
+footer .card p{color:var(--ink);font-size:15px}
+.sign{margin-top:22px;font-size:13px;color:var(--ink-soft);text-align:center}
+
+/* 등급 배지 (사진 대신) */
+.gS{background:var(--pick-deep);color:#fff}
+.gA{background:var(--pick);color:#fff}
+.gB{background:var(--pick-tint);color:var(--pick);border:1px solid #bfe6db}
+.gC{background:#fff4c2;color:var(--ink);border:1px solid #f1df8f}
+.gD{background:#eef4f2;color:var(--ink-soft);border:1px solid var(--line)}
+.gtag{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;font-family:var(--display);font-weight:700;font-size:15px}
+.tbl{border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden}
+thead th{white-space:normal;line-height:1.35}
+td.c{text-align:center}
+thead th.c{text-align:center}
+.tbl tbody th{font-size:13.5px;line-height:1.4}
+.tbl td{font-size:13.5px}
+.grades{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.grades li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:14.5px;line-height:1.5}
+.todo-box{border:1.5px dashed rgba(255,255,255,.45);border-radius:14px;padding:14px;color:#d3eee7;font-size:14.5px}
+.notice .todo{display:block;margin-top:8px}
+img.photo.badge{display:block;background:#fff;border:1px solid var(--line);object-fit:contain;padding:2px}
+.timg{width:36px;height:36px;margin-bottom:4px}
+.grades li{grid-template-columns:44px 1fr}
+.grades .badge{width:44px;height:44px}
+
+.tiers{display:flex;flex-direction:column;gap:12px}
+.tier{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.thead{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center}
+.thead .badge{width:44px;height:44px}
+.thead b{display:block;font-size:16px;line-height:1.35}
+.thead div span{display:block;font-size:13.5px;color:var(--ink-soft);line-height:1.45}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:12px 6px;margin-top:14px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:var(--ink);text-align:center}
+.tile img,.tile .noimg{width:64px;height:64px;border-radius:12px;border:1px solid var(--line);background:#fff;object-fit:contain;padding:3px}
+.tile .noimg{display:grid;place-items:center;font-weight:700;font-size:22px;color:var(--ink-soft);background:var(--paper)}
+.tname{font-size:12.5px;line-height:1.35;color:var(--ink-soft)}
+.tname b{display:block;color:var(--ink);font-size:13px}
+.item{scroll-margin-top:16px}
+.tile .tag{margin:0}
+.tile.is-pick img,.tile.is-pick .noimg{border-color:var(--pick);box-shadow:0 0 0 1px var(--pick)}
+
+/* 구매 버튼 강조 */
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--mark);color:#3a2a00;font-weight:800;font-size:17px;text-decoration:none;border-radius:14px;padding:16px 18px;line-height:1.35;box-shadow:0 3px 0 #e2bd3c,0 8px 18px rgba(11,79,71,.18);border:2px solid #f2c94c}
+.cta::after{content:"→";font-size:19px}
+.cta-note{display:block;text-align:center;font-size:13px;color:var(--ink-soft);margin-top:8px}
+.pick .cta-note{color:#d3eee7}
+@media (prefers-reduced-motion:no-preference){.cta{animation:nudge 2.4s ease-in-out 1s 2}}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translateY(-3px)}}
+.cta{justify-content:flex-start;text-align:left;padding:10px 16px 10px 10px;gap:12px}
+.cta span{flex:1}
+.cta-img{width:48px;height:48px;flex:none;border-radius:10px;background:#fff;object-fit:contain;padding:2px;border:1px solid #f2c94c}
+.tmiss{font-size:11.5px;line-height:1.45;color:var(--warn);background:var(--warn-tint);border-radius:8px;padding:3px 6px;width:100%;word-break:keep-all}
+col.ck{width:9.2%}
+.tbl thead th.c{padding:10px 0;font-size:11px;letter-spacing:-0.6px;text-align:center;word-break:keep-all;vertical-align:middle}
+td.mk{padding:10px 2px;text-align:center;vertical-align:middle;font-size:17px;font-weight:800;line-height:1}
+td.mo{color:var(--pick)} td.mx{color:#b9c7c3} td.mq{color:var(--warn)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:420px){.tbl tbody th{font-size:12.5px}.tbl .timg{width:40px;height:40px}}
+.legend{list-style:none;margin:10px 0 0;padding:10px 12px;background:var(--pick-tint);border-radius:12px;font-size:13.5px;line-height:1.6;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:2px 14px}
+.legend b{color:var(--ink)}.legend .lo{color:var(--pick)}.legend .lx{color:#9fb3ae}.legend .lq{color:var(--warn)}
+.legend li:last-child{flex-basis:100%}
+
+.rowlink{color:inherit;text-decoration:none;display:inline}
+.rowlink:active .timg{opacity:.7}
+
+td.mp{color:var(--pick);opacity:.75}.legend .lp{color:var(--pick)}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">약사 엄마 정리본 · 생리대</p>
+  <h1>순면 생리대,<br><span class="hl">속까지 따져 보셨나요?</span></h1>
+  <div class="stack">
+    <p>쿠팡·네이버에서 많이 팔리는 생리대 34종을 <strong>피부에 닿는 면</strong>, <strong>흡수체</strong>, <strong>통기성</strong>, <strong>피부자극 시험</strong>, <strong>무염소 표백</strong>까지 비교했어요. 모든 제품은 <strong>중형</strong> 기준이에요.</p>
+    <p><strong>유기농 순면 커버</strong>라고 써 있어도, 날개와 흡수체는 <strong>합성섬유</strong>인 제품이 많아요. 그래서 겉부터 속까지 나눠서 정리했습니다.</p>
+    <div class="notice">
+      <p>그 중에서, <strong>약사 엄마</strong>가 <strong>꼼꼼히 비교하고 선택한</strong> 제품은 <b>‘저스트마이데이’</b>입니다.</p>
+      <p style="margin-top:6px">약사 엄마 기준 <b>S등급</b>은 2종이에요. 겉과 날개가 유기농 순면이고, 흡수체에 SAP와 합성섬유가 없고, 방수층 통기성과 피부자극 시험 결과가 있고, 커버를 염소 표백하지 않은 제품이에요.</p>
+      <a class="cta" style="margin-top:14px" href="https://onlon.kr/surl/P/80" target="_blank" rel="noopener"><img class="cta-img" src="img/p21.jpg" alt="" width="48" height="48"><span>저스트마이데이 구매하러 가기</span></a>
+    </div>
+  </div>
+  <nav aria-label="바로가기">
+    <a href="#tier">등급 기준·등급표</a>
+    <a href="#find">고민별로 찾기</a>
+    <a href="#check">확인할 것</a>
+    <a href="#compare">한눈에 비교</a>
+    <a href="#detail">제품별 자세히</a>
+    <a class="go" href="#pick">약사 엄마의 선택</a>
+  </nav>
+</header>
+
+<section id="tier">
+  <h2>등급은 이렇게 나눴어요</h2>
+  <p class="lead">피부에 닿는 면부터, 흡수체, 통기성, 피부자극 시험, 무염소 표백 순으로 봤어요.</p>
+  <ul class="grades" style="margin-top:16px">
+    <li><span class="badge gS">S</span><div>A등급 조건에 <strong>날개까지 유기농 순면</strong>, <strong>방수층 통기성</strong>, <strong>피부자극 시험 결과</strong>, <strong>커버 무염소 표백</strong>까지 있어요 · 2종</div></li>
+    <li><span class="badge gA">A</span><div>겉이 유기농 순면이고, 흡수체에 <strong>SAP와 합성섬유가 모두 없어요</strong>. 다만 <strong>날개 소재</strong>, <strong>방수층 통기성 표기</strong>, <strong>피부자극 시험 데이터</strong> 중 하나 이상이 빠져요 · 6종</div></li>
+    <li><span class="badge gB">B</span><div>겉이 <strong>유기농 순면</strong>이에요. 흡수체에 SAP나 합성섬유가 있거나 확인이 안 됐어요 · 9종</div></li>
+    <li><span class="badge gC">C</span><div>겉이 <strong>순면</strong>이에요(유기농 아님) · 3종</div></li>
+    <li><span class="badge gD">D</span><div>겉이 <strong>합성섬유 부직포</strong>나 재생섬유이거나, 소재를 확인하지 못했어요 · 14종</div></li>
+  </ul>
+  <h3 style="margin-top:26px;font-size:20px">등급별 제품</h3>
+  <p class="lead" style="margin-top:4px">제품을 누르면 자세한 설명으로 넘어가요.</p>
+  <div class="tiers" style="margin-top:14px">
+    <div class="tier tS">
+      <div class="thead"><span class="badge gS" aria-label="S등급">S</span><div><b>S등급 · 2종</b><span>A 조건 + 날개까지 유기농 순면 + 방수층 통기성 + 피부자극 시험 결과 + 커버 무염소 표백</span></div></div>
+      <div class="tiles"><a class="tile is-pick" href="#p32"><img src="img/p21.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>저스트마이데이</b>유기농 순면흡수체</span><span class="tag">약사 엄마 선택</span></a><a class="tile" href="#p23"><img src="img/p18.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>오드리선</b>TCF 더블코어</span></a></div>
+    </div>
+    <div class="tier tA">
+      <div class="thead"><span class="badge gA" aria-label="A등급">A</span><div><b>A등급 · 6종</b><span>겉 유기농 순면 · 흡수체에 SAP·합성섬유 없음 · 날개·통기성·피부자극·무염소 중 빠진 항목 있음</span></div></div>
+      <div class="tiles"><a class="tile" href="#p28"><img src="img/p16.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>나트라케어</b>울트라 패드</span><span class="tmiss">통기성 표기 없음<br>피부자극 자료 없음</span></a><a class="tile" href="#p33"><img src="img/p22.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>이너시아</b>더 프리즘</span><span class="tmiss">무염소 확인 안 됨</span></a><a class="tile" href="#p26"><img src="img/p20.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>잇츠미</b>프리미엄 유기농</span><span class="tmiss">날개 미확인<br>통기성 표기 없음</span></a><a class="tile" href="#p35"><img src="img/p04.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>좋은느낌 라네이처</b>시그니처 울트라슬림</span><span class="tmiss">통기성 표기 없음<br>피부자극 자료 없음<br>무염소 확인 안 됨</span></a><a class="tile" href="#p25"><img src="img/p15.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>콜만</b>유기농 패드</span><span class="tmiss">통기성 근거 부족</span></a><a class="tile" href="#p31"><img src="img/p23.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>하얀하얀</b>순면커버 순면흡수체</span><span class="tmiss">날개 합성</span></a></div>
+    </div>
+    <div class="tier tB">
+      <div class="thead"><span class="badge gB" aria-label="B등급">B</span><div><b>B등급 · 9종</b><span>겉 유기농 순면 · 흡수체에 SAP나 합성섬유</span></div></div>
+      <div class="tiles"><a class="tile" href="#p30"><img src="img/p17.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>내츄럴코튼</b>리올가닉</span></a><a class="tile" href="#p5"><img src="img/p12.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>라엘</b>유기농 순면커버</span></a><a class="tile" href="#p14"><img src="img/p08.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>순수한면</b>건강한 순수한면</span></a><a class="tile" href="#p15"><img src="img/p30.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>쏘피</b>무표백 유기농 100% 순면커버</span></a><a class="tile" href="#p8"><img src="img/p11.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>쏘피</b>유기농 100% 순면커버</span></a><a class="tile" href="#p2"><img src="img/p27.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>오닉</b>유기농 순면커버</span></a><a class="tile" href="#p13"><img src="img/p26.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>유기농본</b>본플러스 유기농 순면커버</span></a><a class="tile" href="#p1"><img src="img/p02.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>좋은느낌</b>유기농 순면커버 맥시슬림</span></a><a class="tile" href="#p34"><img src="img/p36.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>해피문데이</b>유기농 순면커버 날개형</span></a></div>
+    </div>
+    <div class="tier tC">
+      <div class="thead"><span class="badge gC" aria-label="C등급">C</span><div><b>C등급 · 3종</b><span>겉 순면 (유기농 아님)</span></div></div>
+      <div class="tiles"><a class="tile" href="#p3"><img src="img/p07.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>순수한면</b>제로 순면</span></a><a class="tile" href="#p19"><img src="img/p29.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>시크릿데이</b>100% 순면커버 순한코튼 슬림핏</span></a><a class="tile" href="#p21"><img src="img/p03.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>좋은느낌</b>좋은순면 슬림날개</span></a></div>
+    </div>
+    <div class="tier tD">
+      <div class="thead"><span class="badge gD" aria-label="D등급">D</span><div><b>D등급 · 14종</b><span>겉 합성섬유·재생섬유 또는 미확인</span></div></div>
+      <div class="tiles"><a class="tile" href="#p22"><img src="img/p09.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>디어스킨</b>에어엠보</span></a><a class="tile" href="#p24"><img src="img/p47.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>러브유</b>허브데이 날개형</span></a><a class="tile" href="#p16"><img src="img/p14.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>루나미</b>소프트 날개형 (쿠팡 PB)</span></a><a class="tile" href="#p27"><img src="img/p41.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>리버티</b>니어스킨</span></a><a class="tile" href="#p12"><img src="img/p45.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>쏘피</b>귀애랑</span></a><a class="tile" href="#p4"><img src="img/p10.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>쏘피</b>바디피트 볼록맞춤</span></a><a class="tile" href="#p9"><img src="img/p46.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>쏘피</b>쿨링 프레쉬 날개형</span></a><a class="tile" href="#p29"><img src="img/p19.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>예지미인</b>숲속이야기</span></a><a class="tile" href="#p11"><img src="img/p38.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>이브네</b>무표백 코어</span></a><a class="tile" href="#p17"><img src="img/p43.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>잇츠미</b>퓨어</span></a><a class="tile" href="#p6"><img src="img/p42.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>좋은느낌</b>센서티브스킨 날개형</span></a><a class="tile" href="#p10"><img src="img/p01.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>좋은느낌</b>오리지널 울트라날개</span></a><a class="tile" href="#p20"><img src="img/p05.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>화이트</b>수퍼흡수</span></a><a class="tile" href="#p7"><img src="img/p06.jpg" alt="" width="64" height="64" loading="lazy"><span class="tname"><b>화이트</b>올데이드라이</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section id="find">
+  <h2>고민별로 찾기</h2>
+  <p class="lead">가까운 고민부터 보세요.</p>
+  <div class="stack" style="margin-top:16px">
+
+    <div class="card">
+      <h3>날개부터 흡수체까지 순면이었으면 해요</h3>
+      <p>날개가 순면이고 흡수체에도 순면을 쓴 제품이에요. 등급 순으로 뒀어요.</p>
+      <ul class="plist">
+        <li class="is-pick"><img class="badge photo" src="img/p21.jpg" alt="저스트마이데이 유기농 순면흡수체 제품 사진" width="52" height="52"><div><div class="pname">저스트마이데이 유기농 순면흡수체<span class="tag">약사 엄마 선택</span></div><div class="pmeta">S등급 · 흡수체 유기농 순면+펄프</div></div></li>
+        <li><img class="badge photo" src="img/p18.jpg" alt="오드리선 TCF 더블코어 제품 사진" width="52" height="52"><div><div class="pname">오드리선 TCF 더블코어</div><div class="pmeta">S등급 · 흡수체 유기농 순면+펄프</div></div></li>
+        <li><img class="badge photo" src="img/p15.jpg" alt="콜만 유기농 패드 제품 사진" width="52" height="52"><div><div class="pname">콜만 유기농 패드</div><div class="pmeta">A등급 · 흡수체 유기농 순면</div></div></li>
+        <li><img class="badge photo" src="img/p20.jpg" alt="잇츠미 프리미엄 유기농 제품 사진" width="52" height="52"><div><div class="pname">잇츠미 프리미엄 유기농</div><div class="pmeta">A등급 · 흡수체 순면+펄프</div></div></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>흡수체에 SAP·합성섬유가 없었으면 해요</h3>
+      <p>겉이 유기농 순면이고 흡수체에 SAP와 합성섬유가 없는 A등급 이상 제품이에요. 피부자극 시험 자료가 있는지도 같이 적었어요.</p>
+      <ul class="plist">
+        <li class="is-pick"><img class="badge photo" src="img/p21.jpg" alt="저스트마이데이 유기농 순면흡수체 제품 사진" width="52" height="52"><div><div class="pname">저스트마이데이 유기농 순면흡수체<span class="tag">약사 엄마 선택</span></div><div class="pmeta">S등급 · 피부자극 병원 임상 + 피부 저자극 테스트 엑설런트</div></div></li>
+        <li><img class="badge photo" src="img/p16.jpg" alt="나트라케어 울트라 패드 제품 사진" width="52" height="52"><div><div class="pname">나트라케어 울트라 패드</div><div class="pmeta">A등급 · 피부자극 시험 자료 못 찾음</div></div></li>
+        <li><img class="badge photo" src="img/p18.jpg" alt="오드리선 TCF 더블코어 제품 사진" width="52" height="52"><div><div class="pname">오드리선 TCF 더블코어</div><div class="pmeta">S등급 · 피부자극 더마테스트 최고 등급</div></div></li>
+        <li><img class="badge photo" src="img/p22.jpg" alt="이너시아 더 프리즘 제품 사진" width="52" height="52"><div><div class="pname">이너시아 더 프리즘</div><div class="pmeta">A등급 · 피부자극 더마테스트 인증</div></div></li>
+        <li><img class="badge photo" src="img/p20.jpg" alt="잇츠미 프리미엄 유기농 제품 사진" width="52" height="52"><div><div class="pname">잇츠미 프리미엄 유기농</div><div class="pmeta">A등급 · 피부자극 더마테스트 엑설런트 (2024)</div></div></li>
+        <li><img class="badge photo" src="img/p04.jpg" alt="좋은느낌 라네이처 시그니처 울트라슬림 제품 사진" width="52" height="52"><div><div class="pname">좋은느낌 라네이처 시그니처 울트라슬림</div><div class="pmeta">A등급 · 피부자극 시험 자료 못 찾음</div></div></li>
+        <li><img class="badge photo" src="img/p15.jpg" alt="콜만 유기농 패드 제품 사진" width="52" height="52"><div><div class="pname">콜만 유기농 패드</div><div class="pmeta">A등급 · 피부자극 피부 저자극 임상 (200명, 산부인과 전문의 관리)</div></div></li>
+        <li><img class="badge photo" src="img/p23.jpg" alt="하얀하얀 순면커버 순면흡수체 제품 사진" width="52" height="52"><div><div class="pname">하얀하얀 순면커버 순면흡수체</div><div class="pmeta">A등급 · 피부자극 독일 더마테스트</div></div></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>답답하지 않았으면 해요</h3>
+      <p>방수층 통기성이 시험으로 확인됐거나, 제조사가 통기성·투습성 방수층이라고 밝힌 제품이에요. 시험 확인 제품을 먼저, 나머지는 등급 순으로 뒀어요.</p>
+      <ul class="plist">
+        <li class="is-pick"><img class="badge photo" src="img/p21.jpg" alt="저스트마이데이 유기농 순면흡수체 제품 사진" width="52" height="52"><div><div class="pname">저스트마이데이 유기농 순면흡수체<span class="tag">약사 엄마 선택</span></div><div class="pmeta">S등급 · 회사 자료에 &#x27;통기성 방수층&#x27; 표기 + 탄산칼슘</div></div></li>
+        <li><img class="badge photo" src="img/p17.jpg" alt="내츄럴코튼 리올가닉 제품 사진" width="52" height="52"><div><div class="pname">내츄럴코튼 리올가닉</div><div class="pmeta">B등급 · 소비자원 2023 시험에서 생리대 안쪽 습도가 낮게 나옴 (전성분에 &#x27;투습성 방수층&#x27; 표기, 탄산칼슘은 표기 없음)</div></div></li>
+        <li><img class="badge photo" src="img/p18.jpg" alt="오드리선 TCF 더블코어 제품 사진" width="52" height="52"><div><div class="pname">오드리선 TCF 더블코어</div><div class="pmeta">S등급 · &#x27;숨쉬는 백시트&#x27; 표방 + 탄산칼슘</div></div></li>
+        <li><img class="badge photo" src="img/p23.jpg" alt="하얀하얀 순면커버 순면흡수체 제품 사진" width="52" height="52"><div><div class="pname">하얀하얀 순면커버 순면흡수체</div><div class="pmeta">A등급 · &#x27;통기성&#x27; 표기 + 탄산칼슘</div></div></li>
+        <li><img class="badge photo" src="img/p08.jpg" alt="순수한면 건강한 순수한면 제품 사진" width="52" height="52"><div><div class="pname">순수한면 건강한 순수한면</div><div class="pmeta">B등급 · 전성분상 방수층은 PE 필름(산화티탄)뿐이고 탄산칼슘·통기성 표기 없음</div></div></li>
+        <li><img class="badge photo" src="img/p26.jpg" alt="유기농본 본플러스 유기농 순면커버 제품 사진" width="52" height="52"><div><div class="pname">유기농본 본플러스 유기농 순면커버</div><div class="pmeta">B등급 · 방수층 PE 필름에 탄산칼슘은 있지만 &#x27;통기성&#x27; 표기는 없음</div></div></li>
+        <li><img class="badge photo" src="img/p29.jpg" alt="시크릿데이 100% 순면커버 순한코튼 슬림핏 제품 사진" width="52" height="52"><div><div class="pname">시크릿데이 100% 순면커버 순한코튼 슬림핏</div><div class="pmeta">C등급 · 탄산칼슘·통기성 표기 없음</div></div></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="check">
+  <h2>표 볼 때 같이 확인할 것</h2>
+  <ol class="checks" style="margin-top:14px">
+    <li><div><h3>날개</h3><p>등급에는 넣지 않았지만 날개도 피부에 닿아요. 유기농 커버여도 날개는 합성 부직포인 제품이 많아요.</p></div></li>
+    <li><div><h3>흡수체 속 부직포</h3><p>'부직포'는 소재가 여러 가지예요. 펄프 부직포는 괜찮고, PE/PP라고 적혀 있으면 합성섬유예요.</p></div></li>
+    <li><div><h3>방수층 통기성</h3><p>방수층에 탄산칼슘이 있고 '통기성'이나 '투습성' 표기까지 있으면 통기성 필름이라고 볼 수 있어요. 탄산칼슘만 있거나, 표기만 있고 탄산칼슘이 없으면 근거가 부족해요. 소비자원 시험으로 확인된 제품도 인정했어요.</p></div></li>
+    <li><div><h3>향료·한방</h3><p>쏘피 쿨링프레쉬(향료), 쏘피 귀애랑(한방 방취제), 러브유 허브데이(착향제)에는 향 성분이 들어 있어요.</p></div></li>
+  </ol>
+</section>
+
+<section id="compare">
+  <h2>한눈에 비교</h2>
+  <p class="lead">약사 엄마의 선택을 맨 위에, 나머지는 등급 순으로 정리했어요.</p>
+  <ul class="legend"><li><b>겉·날개</b> 유기농 순면</li><li><b>흡수체</b> SAP·합성섬유 없음</li><li><b>통기성</b> 방수층 통기성 표기·시험</li><li><b>피부 자극</b> 시험 결과 공개</li><li><b>무염소</b> 커버를 염소 표백하지 않음(무표백 포함)</li><li><b class="lo">○</b> 해당 <b class="lp">△</b> 순면이지만 유기농 아님 <b class="lx">×</b> 해당 안 됨 <b class="lq">?</b> 확인 안 됨</li></ul>
+  <div class="tbl" style="margin-top:14px" role="region" aria-label="생리대 34종 비교표">
+    <table>
+      <colgroup><col><col style="width:40px"><col class="ck"><col class="ck"><col class="ck"><col class="ck"><col class="ck"><col class="ck"></colgroup>
+      <thead>
+        <tr><th>제품</th><th class="c">등급</th><th class="c">겉</th><th class="c">날개</th><th class="c">흡수<br>체</th><th class="c">통기<br>성</th><th class="c">피부<br>자극</th><th class="c">무<br>염소</th></tr>
+      </thead>
+      <tbody>
+          <tr class="is-pick">
+            <th><a class="rowlink" href="#p32"><img class="timg photo" src="img/p21.jpg" alt="저스트마이데이 유기농 순면흡수체 제품 사진" width="36" height="36">저스트마이데이 유기농 순면흡수체</a><span class="tag">약사 엄마 선택</span></th>
+            <td class="c"><span class="gtag gS" aria-label="S등급">S</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">날개 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">흡수체 SAP·합성섬유 없음 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">방수층 통기성 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p23"><img class="timg photo" src="img/p18.jpg" alt="오드리선 TCF 더블코어 제품 사진" width="36" height="36">오드리선 TCF 더블코어</a></th>
+            <td class="c"><span class="gtag gS" aria-label="S등급">S</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">날개 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">흡수체 SAP·합성섬유 없음 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">방수층 통기성 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p28"><img class="timg photo" src="img/p16.jpg" alt="나트라케어 울트라 패드 제품 사진" width="36" height="36">나트라케어 울트라 패드</a></th>
+            <td class="c"><span class="gtag gA" aria-label="A등급">A</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">날개 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">흡수체 SAP·합성섬유 없음 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p33"><img class="timg photo" src="img/p22.jpg" alt="이너시아 더 프리즘 제품 사진" width="36" height="36">이너시아 더 프리즘</a></th>
+            <td class="c"><span class="gtag gA" aria-label="A등급">A</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">날개 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">흡수체 SAP·합성섬유 없음 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">방수층 통기성 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p26"><img class="timg photo" src="img/p20.jpg" alt="잇츠미 프리미엄 유기농 제품 사진" width="36" height="36">잇츠미 프리미엄 유기농</a></th>
+            <td class="c"><span class="gtag gA" aria-label="A등급">A</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mp"><span aria-hidden="true">△</span><span class="sr">날개 유기농 순면 일부만 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">흡수체 SAP·합성섬유 없음 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p35"><img class="timg photo" src="img/p04.jpg" alt="좋은느낌 라네이처 시그니처 울트라슬림 제품 사진" width="36" height="36">좋은느낌 라네이처 시그니처 울트라슬림</a></th>
+            <td class="c"><span class="gtag gA" aria-label="A등급">A</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">날개 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">흡수체 SAP·합성섬유 없음 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p25"><img class="timg photo" src="img/p15.jpg" alt="콜만 유기농 패드 제품 사진" width="36" height="36">콜만 유기농 패드</a></th>
+            <td class="c"><span class="gtag gA" aria-label="A등급">A</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">날개 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">흡수체 SAP·합성섬유 없음 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p31"><img class="timg photo" src="img/p23.jpg" alt="하얀하얀 순면커버 순면흡수체 제품 사진" width="36" height="36">하얀하얀 순면커버 순면흡수체</a></th>
+            <td class="c"><span class="gtag gA" aria-label="A등급">A</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">흡수체 SAP·합성섬유 없음 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">방수층 통기성 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p30"><img class="timg photo" src="img/p17.jpg" alt="내츄럴코튼 리올가닉 제품 사진" width="36" height="36">내츄럴코튼 리올가닉</a></th>
+            <td class="c"><span class="gtag gB" aria-label="B등급">B</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">방수층 통기성 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p5"><img class="timg photo" src="img/p12.jpg" alt="라엘 유기농 순면커버 제품 사진" width="36" height="36">라엘 유기농 순면커버</a></th>
+            <td class="c"><span class="gtag gB" aria-label="B등급">B</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">방수층 통기성 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p14"><img class="timg photo" src="img/p08.jpg" alt="순수한면 건강한 순수한면 제품 사진" width="36" height="36">순수한면 건강한 순수한면</a></th>
+            <td class="c"><span class="gtag gB" aria-label="B등급">B</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p15"><img class="timg photo" src="img/p30.jpg" alt="쏘피 무표백 유기농 100% 순면커버 제품 사진" width="36" height="36">쏘피 무표백 유기농 100% 순면커버</a></th>
+            <td class="c"><span class="gtag gB" aria-label="B등급">B</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p8"><img class="timg photo" src="img/p11.jpg" alt="쏘피 유기농 100% 순면커버 제품 사진" width="36" height="36">쏘피 유기농 100% 순면커버</a></th>
+            <td class="c"><span class="gtag gB" aria-label="B등급">B</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p2"><img class="timg photo" src="img/p27.jpg" alt="오닉 유기농 순면커버 제품 사진" width="36" height="36">오닉 유기농 순면커버</a></th>
+            <td class="c"><span class="gtag gB" aria-label="B등급">B</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p13"><img class="timg photo" src="img/p26.jpg" alt="유기농본 본플러스 유기농 순면커버 제품 사진" width="36" height="36">유기농본 본플러스 유기농 순면커버</a></th>
+            <td class="c"><span class="gtag gB" aria-label="B등급">B</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p1"><img class="timg photo" src="img/p02.jpg" alt="좋은느낌 유기농 순면커버 맥시슬림 제품 사진" width="36" height="36">좋은느낌 유기농 순면커버 맥시슬림</a></th>
+            <td class="c"><span class="gtag gB" aria-label="B등급">B</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p34"><img class="timg photo" src="img/p36.jpg" alt="해피문데이 유기농 순면커버 날개형 제품 사진" width="36" height="36">해피문데이 유기농 순면커버 날개형</a></th>
+            <td class="c"><span class="gtag gB" aria-label="B등급">B</span></td>
+            <td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">겉 유기농 순면 해당</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">날개 유기농 순면 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">염소 표백 안 함 해당</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p3"><img class="timg photo" src="img/p07.jpg" alt="순수한면 제로 순면 제품 사진" width="36" height="36">순수한면 제로 순면</a></th>
+            <td class="c"><span class="gtag gC" aria-label="C등급">C</span></td>
+            <td class="c mk mp"><span aria-hidden="true">△</span><span class="sr">겉 유기농 순면 일부만 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p19"><img class="timg photo" src="img/p29.jpg" alt="시크릿데이 100% 순면커버 순한코튼 슬림핏 제품 사진" width="36" height="36">시크릿데이 100% 순면커버 순한코튼 슬림핏</a></th>
+            <td class="c"><span class="gtag gC" aria-label="C등급">C</span></td>
+            <td class="c mk mp"><span aria-hidden="true">△</span><span class="sr">겉 유기농 순면 일부만 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p21"><img class="timg photo" src="img/p03.jpg" alt="좋은느낌 좋은순면 슬림날개 제품 사진" width="36" height="36">좋은느낌 좋은순면 슬림날개</a></th>
+            <td class="c"><span class="gtag gC" aria-label="C등급">C</span></td>
+            <td class="c mk mp"><span aria-hidden="true">△</span><span class="sr">겉 유기농 순면 일부만 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p22"><img class="timg photo" src="img/p09.jpg" alt="디어스킨 에어엠보 제품 사진" width="36" height="36">디어스킨 에어엠보</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">방수층 통기성 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p24"><img class="timg photo" src="img/p47.jpg" alt="러브유 허브데이 날개형 제품 사진" width="36" height="36">러브유 허브데이 날개형</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">날개 유기농 순면 확인 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p16"><img class="timg photo" src="img/p14.jpg" alt="루나미 소프트 날개형 (쿠팡 PB) 제품 사진" width="36" height="36">루나미 소프트 날개형 (쿠팡 PB)</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">날개 유기농 순면 확인 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">방수층 통기성 해당</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p27"><img class="timg photo" src="img/p41.jpg" alt="리버티 니어스킨 제품 사진" width="36" height="36">리버티 니어스킨</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">날개 유기농 순면 확인 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p12"><img class="timg photo" src="img/p45.jpg" alt="쏘피 귀애랑 제품 사진" width="36" height="36">쏘피 귀애랑</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">날개 유기농 순면 확인 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">흡수체 SAP·합성섬유 없음 확인 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p4"><img class="timg photo" src="img/p10.jpg" alt="쏘피 바디피트 볼록맞춤 제품 사진" width="36" height="36">쏘피 바디피트 볼록맞춤</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p9"><img class="timg photo" src="img/p46.jpg" alt="쏘피 쿨링 프레쉬 날개형 제품 사진" width="36" height="36">쏘피 쿨링 프레쉬 날개형</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p29"><img class="timg photo" src="img/p19.jpg" alt="예지미인 숲속이야기 제품 사진" width="36" height="36">예지미인 숲속이야기</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p11"><img class="timg photo" src="img/p38.jpg" alt="이브네 무표백 코어 제품 사진" width="36" height="36">이브네 무표백 코어</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mo"><span aria-hidden="true">○</span><span class="sr">피부자극 시험 해당</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p17"><img class="timg photo" src="img/p43.jpg" alt="잇츠미 퓨어 제품 사진" width="36" height="36">잇츠미 퓨어</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">날개 유기농 순면 확인 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p6"><img class="timg photo" src="img/p42.jpg" alt="좋은느낌 센서티브스킨 날개형 제품 사진" width="36" height="36">좋은느낌 센서티브스킨 날개형</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p10"><img class="timg photo" src="img/p01.jpg" alt="좋은느낌 오리지널 울트라날개 제품 사진" width="36" height="36">좋은느낌 오리지널 울트라날개</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p20"><img class="timg photo" src="img/p05.jpg" alt="화이트 수퍼흡수 제품 사진" width="36" height="36">화이트 수퍼흡수</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+          <tr>
+            <th><a class="rowlink" href="#p7"><img class="timg photo" src="img/p06.jpg" alt="화이트 올데이드라이 제품 사진" width="36" height="36">화이트 올데이드라이</a></th>
+            <td class="c"><span class="gtag gD" aria-label="D등급">D</span></td>
+            <td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">겉 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">날개 유기농 순면 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">흡수체 SAP·합성섬유 없음 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">방수층 통기성 해당 안 됨</span></td><td class="c mk mx"><span aria-hidden="true">×</span><span class="sr">피부자극 시험 해당 안 됨</span></td><td class="c mk mq"><span aria-hidden="true">?</span><span class="sr">염소 표백 안 함 확인 안 됨</span></td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="detail">
+  <h2>제품별 자세히</h2>
+  <p class="lead">약사 엄마의 선택을 맨 위에, 나머지는 ㄱㄴㄷ 순으로 정리했어요. 겉부터 방수층까지 나눠 적었어요. '확인 필요'는 공개 자료에서 찾지 못한 칸이에요.</p>
+  <div class="stack" style="margin-top:16px">
+
+    <article class="card item is-pick" id="p32">
+      <div class="head"><img class="badge photo" src="img/p21.jpg" alt="저스트마이데이 유기농 순면흡수체 제품 사진" width="52" height="52"><div class="top"><h3>저스트마이데이 유기농 순면흡수체<span class="tag">약사 엄마 선택</span></h3><span class="pill gS">S등급</span></div></div>
+      <p class="say">겉·날개가 유기농 순면이고, 흡수층도 유기농 순면 2겹(사이에 천연 유래 펄프)이에요. SAP·합성섬유가 없고, 병원 임상과 피부 저자극 테스트 엑설런트도 받았어요.</p><a class="cta" style="margin:4px 0 12px" href="https://onlon.kr/surl/P/80" target="_blank" rel="noopener"><img class="cta-img" src="img/p21.jpg" alt="" width="48" height="48"><span>저스트마이데이 구매하러 가기</span></a>
+      <dl>
+        <dt>겉</dt><dd>유기농 순면(OCS 100)</dd>
+        <dt>날개</dt><dd>유기농 순면</dd>
+        <dt>흡수체</dt><dd>유기농 순면 1·2차 흡수층 + 사이에 천연 유래 펄프 (C폴딩 구조)</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 없음</dd>
+        <dt>방수층</dt><dd>통기성 PE 필름(탄산칼슘)</dd>
+        <dt>통기성</dt><dd>제조사 표기<span class="sub">회사 자료에 &#x27;통기성 방수층&#x27; 표기 + 탄산칼슘</span></dd>
+        <dt>피부자극</dt><dd>병원 임상 + 피부 저자극 테스트 엑설런트</dd>
+        <dt>표백</dt><dd>무염소 표백(커버·흡수체), 완전무염소(TCF)인지는 표기 없음</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>저스트마이데이</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p28">
+      <div class="head"><img class="badge photo" src="img/p16.jpg" alt="나트라케어 울트라 패드 제품 사진" width="52" height="52"><div class="top"><h3>나트라케어 울트라 패드</h3><span class="pill gA">A등급</span></div></div>
+      <p class="say">유기농 커버에 흡수체가 펄프뿐이에요. 피부자극 시험 자료는 못 찾았어요.</p>
+      <dl>
+        <dt>겉</dt><dd>유기농 순면 부직포</dd>
+        <dt>날개</dt><dd>유기농 면</dd>
+        <dt>흡수체</dt><dd>면상펄프(천연 펄프)</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 없음</dd>
+        <dt>방수층</dt><dd>전분계 생분해 필름</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd>과산화수소 표백(무염소)</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>Natracare (수입 SEC코리아)</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p30">
+      <div class="head"><img class="badge photo" src="img/p17.jpg" alt="내츄럴코튼 리올가닉 제품 사진" width="52" height="52"><div class="top"><h3>내츄럴코튼 리올가닉</h3><span class="pill gB">B등급</span></div></div>
+      <p class="say">커버는 유기농 순면인데, 흡수층에 PE/PP 합성섬유가 들어 있어 B예요. 상세페이지는 &#x27;100% 순면 흡수체&#x27;라고 하지만 전성분에는 합성섬유와 펄프도 있어요.</p>
+      <dl>
+        <dt>겉</dt><dd>유기농 순면부직포 (&#x27;100% 유기농 순면커버&#x27;, 양옆 날개 제외)</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 (사이드, 합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 복합섬유(지지흡수체) + 펄프부직포 + 순면부직포</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 투습성 방수층</dd>
+        <dt>통기성</dt><dd>시험으로 확인<span class="sub">소비자원 2023 시험에서 생리대 안쪽 습도가 낮게 나옴 (전성분에 &#x27;투습성 방수층&#x27; 표기, 탄산칼슘은 표기 없음)</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 엑설런트</dd>
+        <dt>표백</dt><dd>전제품 무염소표백 (상세페이지)</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음 (스마트스토어, 사용자 캡처)</span></dd>
+        <dt>제조·판매</dt><dd>내츄럴코튼 (중국 현지공장 제조)</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p22">
+      <div class="head"><img class="badge photo" src="img/p09.jpg" alt="디어스킨 에어엠보 제품 사진" width="52" height="52"><div class="top"><h3>디어스킨 에어엠보</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">표지가 PE/PP 복합섬유 부직포예요. &#x27;순면감촉&#x27;은 촉감을 말하는 표현이고, 방수층은 투습성 필름이에요.</p>
+      <dl>
+        <dt>겉</dt><dd>PE/PP 복합섬유 부직포(&#x27;순면감촉&#x27;)</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포(확산층) + 흡수지 + 면상펄프</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘)</dd>
+        <dt>통기성</dt><dd>제조사 표기<span class="sub">&#x27;투습성 방수층&#x27; 표기</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>깨끗한나라</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p5">
+      <div class="head"><img class="badge photo" src="img/p12.jpg" alt="라엘 유기농 순면커버 제품 사진" width="52" height="52"><div class="top"><h3>라엘 유기농 순면커버</h3><span class="pill gB">B등급</span></div></div>
+      <p class="say">유기농 순면 표지 아래 흡수층에 아크릴산나트륨공중합체(SAP)와 PE/PP 부직포가 들어가서 B예요.</p>
+      <dl>
+        <dt>겉</dt><dd>순면부직포 (OCS Blended, 제품 전체 7~10% 유기농 순면) + PE/PP 복합섬유 부직포</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포 (표지 구성상 합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 복합섬유 부직포 + 흡수지 + 면상펄프 + 아쿠아키프(아크릴산나트륨공중합체)</dd>
+        <dt>SAP</dt><dd>있음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘·산화티탄)</dd>
+        <dt>통기성</dt><dd>제조사 표기<span class="sub">상세페이지 &#x27;통기성 백시트&#x27; + 전성분 PE 필름에 탄산칼슘</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 엑설런트 5-star (2020, 완제품, 20명)</dd>
+        <dt>표백</dt><dd>TCF 커버만</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">소재 목록에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>라엘 (제조 에스에스케이)</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p24">
+      <div class="head"><img class="badge photo" src="img/p47.jpg" alt="러브유 허브데이 날개형 제품 사진" width="52" height="52"><div class="top"><h3>러브유 허브데이 날개형</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">피부에 닿는 커버가 폴리프로필렌 합성 부직포이고, 흡수층에 고분자흡수지(SAP), 향료(박하유·용뇌·알로에)와 어성초가 들어 있어 D예요.</p>
+      <dl>
+        <dt>겉</dt><dd>폴리프로필렌 부직포(산화티탄, 합성)</dd>
+        <dt>날개</dt><dd>폴리프로필렌 부직포 (표지 구성상 합성)</dd>
+        <dt>흡수체</dt><dd>면상펄프(우드셀룰로오스) + 고분자흡수지(펄프·고분자 흡수제)</dd>
+        <dt>SAP</dt><dd>있음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 없음</dd>
+        <dt>방수층</dt><dd>PE 필름(저밀도 PE·산화티탄)</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">방수층 PE 필름(산화티탄)에 탄산칼슘·통기성 표기 없음 (쿠팡 표시사항)</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 완료 (판매처 표기)</dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>있음<span class="sub">향료(박하유·용뇌·알로에: 착향제), 어성초(방취제) — 쿠팡 전성분</span></dd>
+        <dt>제조·판매</dt><dd>(주)허브데이 수입 · 중국 Foshan Nanhai Xiqiao Qifeng 제조</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p16">
+      <div class="head"><img class="badge photo" src="img/p14.jpg" alt="루나미 소프트 날개형 (쿠팡 PB) 제품 사진" width="52" height="52"><div class="top"><h3>루나미 소프트 날개형 (쿠팡 PB)</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">피부에 닿는 커버가 PE/PP 합성섬유 부직포이고, 흡수층에 SAP(폴리아크릴산나트륨)도 들어 있어 D예요. 방수층은 탄산칼슘이 든 통기성 백시트예요.</p>
+      <dl>
+        <dt>겉</dt><dd>PE/PP 복합섬유 부직포 (합성)</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포 (합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 복합섬유 부직포 + 고분자흡수시트 합지부직포(폴리아크릴산나트륨·면상펄프·부직포)</dd>
+        <dt>SAP</dt><dd>있음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘·산화티탄)</dd>
+        <dt>통기성</dt><dd>제조사 표기<span class="sub">&#x27;통기성 백시트&#x27; 표기 + 전성분 PE 필름에 탄산칼슘</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음 (쿠팡 표시사항, 대형 기준)</span></dd>
+        <dt>제조·판매</dt><dd>씨피엘비(주) 판매 · (주)에스에스케이 제조</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p27">
+      <div class="head"><img class="badge photo" src="img/p41.jpg" alt="리버티 니어스킨 제품 사진" width="52" height="52"><div class="top"><h3>리버티 니어스킨</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">피부에 닿는 커버가 PE/폴리에스테르 합성 부직포이고, 흡수층에 PE/PP 합성섬유와 SAP(아쿠아키프)가 있어 D예요. 더마테스트 엑설런트는 받았어요.</p>
+      <dl>
+        <dt>겉</dt><dd>PE/폴리에스테르 섬유 부직포 (합성)</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포 (사이드, 합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 복합섬유 부직포 + 흡수지(펄프) + 면상펄프 + 아쿠아키프(폴리아크릴산나트륨)</dd>
+        <dt>SAP</dt><dd>있음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘·산화티탄)</dd>
+        <dt>통기성</dt><dd>탄산칼슘만<span class="sub">탄산칼슘 있음, 통기성 표기는 없음 (브랜드스토어 전성분)</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 엑설런트</dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음 (브랜드스토어, 사용자 캡처)</span></dd>
+        <dt>제조·판매</dt><dd>(주)서림</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p14">
+      <div class="head"><img class="badge photo" src="img/p08.jpg" alt="순수한면 건강한 순수한면 제품 사진" width="52" height="52"><div class="top"><h3>순수한면 건강한 순수한면</h3><span class="pill gB">B등급</span></div></div>
+      <p class="say">OCS 유기농 커버(날개 제외)에 더마테스트 엑설런트까지 받았지만, 흡수층에 PE/PP 합성섬유가 있어 B예요. 상세페이지의 &#x27;천연소재 흡수체&#x27;는 흡수지·면상펄프에만 해당해요.</p>
+      <dl>
+        <dt>겉</dt><dd>유기농 순면 커버</dd>
+        <dt>날개</dt><dd>PE/PP 부직포(시어버터 코팅)</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포(확산층) + 흡수지(펄프)</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(산화티탄)</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">전성분상 방수층은 PE 필름(산화티탄)뿐이고 탄산칼슘·통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 엑설런트 (2021, 커버·날개)</dd>
+        <dt>표백</dt><dd>TCF(완전무염소) 커버만</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">향료·한방 없음 (날개에 시어버터 코팅)</span></dd>
+        <dt>제조·판매</dt><dd>깨끗한나라</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p3">
+      <div class="head"><img class="badge photo" src="img/p07.jpg" alt="순수한면 제로 순면 제품 사진" width="52" height="52"><div class="top"><h3>순수한면 제로 순면</h3><span class="pill gC">C등급</span></div></div>
+      <p class="say">겉이 일반 순면이에요(유기농 아님). 더마테스트는 있어요.</p>
+      <dl>
+        <dt>겉</dt><dd>면 부직포(100% 자연순면)</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포(확산층) + 흡수지 + 면상펄프</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 엑설런트</dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>깨끗한나라</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p19">
+      <div class="head"><img class="badge photo" src="img/p29.jpg" alt="시크릿데이 100% 순면커버 순한코튼 슬림핏 제품 사진" width="52" height="52"><div class="top"><h3>시크릿데이 100% 순면커버 순한코튼 슬림핏</h3><span class="pill gC">C등급</span></div></div>
+      <p class="say">겉은 일반 순면이라 C예요. 흡수층에 SAP(폴리아크릴산나트륨)와 PE/PP 부직포가 함께 들어 있어요.</p>
+      <dl>
+        <dt>겉</dt><dd>면부직포(면섬유, 유기농 표기 없음)</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포(합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포(확산층) + 흡수지(펄프) + 면상펄프 + 폴리아크릴산나트륨</dd>
+        <dt>SAP</dt><dd>있음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(산화티탄)</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">탄산칼슘·통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">브랜드스토어 전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>깨끗한나라 제조 · 하이베러 판매</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p12">
+      <div class="head"><img class="badge photo" src="img/p45.jpg" alt="쏘피 귀애랑 제품 사진" width="52" height="52"><div class="top"><h3>쏘피 귀애랑</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">식약처 허가 원료에 향부자·당귀·인진호·쑥 같은 한방 원료가 들어가 있고, 표지는 PE·폴리에스테르 부직포예요.</p>
+      <dl>
+        <dt>겉</dt><dd>PE·폴리에스테르 복합섬유 부직포(합성)</dd>
+        <dt>날개</dt><dd>부직포(소재 미기재)</dd>
+        <dt>흡수체</dt><dd>부직포(소재 미기재) + 흡수지 + 면상펄프 + 보강지</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 <span class="todo">확인 필요</span></dd>
+        <dt>방수층</dt><dd>PE 필름(연녹색)</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>있음<span class="sub">향부자·당귀·인진호·애엽(쑥) (식약처 허가 원료)</span></dd>
+        <dt>제조·판매</dt><dd>LG유니참</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p15">
+      <div class="head"><img class="badge photo" src="img/p30.jpg" alt="쏘피 무표백 유기농 100% 순면커버 제품 사진" width="52" height="52"><div class="top"><h3>쏘피 무표백 유기농 100% 순면커버</h3><span class="pill gB">B등급</span></div></div>
+      <p class="say">유기농 순면 커버로 바뀐 제품이에요. SAP는 없지만 흡수층에 PE/PP 부직포가 들어 있어 B예요.</p>
+      <dl>
+        <dt>겉</dt><dd>순면 부직포(&#x27;유기농 100% 순면커버&#x27; 표방) + PE/PP 부직포</dd>
+        <dt>날개</dt><dd>PE/PP 부직포(합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포 + 펄프흡수지 + 면상펄프 + 보강지</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(산화티탄)</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">탄산칼슘·통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd>무표백 (제품명 기준)</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">브랜드스토어 전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>LG유니참</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p4">
+      <div class="head"><img class="badge photo" src="img/p10.jpg" alt="쏘피 바디피트 볼록맞춤 제품 사진" width="52" height="52"><div class="top"><h3>쏘피 바디피트 볼록맞춤</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">표지가 PE·폴리에스테르 계열 합성 부직포라 D예요. 표지에 습윤제 성분이 따로 쓰였어요.</p>
+      <dl>
+        <dt>겉</dt><dd>PE/폴리에스테르 + PP/PE 부직포</dd>
+        <dt>날개</dt><dd>PP/PE 부직포</dd>
+        <dt>흡수체</dt><dd>면상펄프 + 흡수지 + PE/PP 부직포</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">방수층 통기성 표기 없음 (커버 엠보로 통기성 향상 표방)</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">향료·한방 없음 (습윤제 카프릴릭/카프릭트리글리세라이드)</span></dd>
+        <dt>제조·판매</dt><dd>LG유니참</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p8">
+      <div class="head"><img class="badge photo" src="img/p11.jpg" alt="쏘피 유기농 100% 순면커버 제품 사진" width="52" height="52"><div class="top"><h3>쏘피 유기농 100% 순면커버</h3><span class="pill gB">B등급</span></div></div>
+      <p class="say">OCS 유기농 순면 표지를 썼지만 흡수층에 PE/PP 부직포가 있어 B예요.</p>
+      <dl>
+        <dt>겉</dt><dd>유기농 순면 커버(OCS 100)</dd>
+        <dt>날개</dt><dd>PE/PP 부직포(합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포 + 흡수지 + 면상펄프</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">탄산칼슘·통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>LG유니참</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p9">
+      <div class="head"><img class="badge photo" src="img/p46.jpg" alt="쏘피 쿨링 프레쉬 날개형 제품 사진" width="52" height="52"><div class="top"><h3>쏘피 쿨링 프레쉬 날개형</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">방취 향료가 들어간 라인이고, 표지는 합성 부직포예요. 전성분은 아직 판매처 자료로 재확인하지 못했어요.</p>
+      <dl>
+        <dt>겉</dt><dd>합성 부직포</dd>
+        <dt>날개</dt><dd>합성 부직포</dd>
+        <dt>흡수체</dt><dd>면상펄프 + 흡수지 + PE/PP 부직포</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>있음<span class="sub">향료(방취제)</span></dd>
+        <dt>제조·판매</dt><dd>LG유니참</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p29">
+      <div class="head"><img class="badge photo" src="img/p19.jpg" alt="예지미인 숲속이야기 제품 사진" width="52" height="52"><div class="top"><h3>예지미인 숲속이야기</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">피부 쪽 커버 원료가 레이온(리오셀) 계열 재생섬유라 D로 분류했어요. 흡수층에는 아크릴산나트륨공중합체(SAP)가 있어요.</p>
+      <dl>
+        <dt>겉</dt><dd>레이온(리오셀) 커버</dd>
+        <dt>날개</dt><dd>리오셀</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포 + 고분자흡수지(아크릴산나트륨공중합체)</dd>
+        <dt>SAP</dt><dd>있음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘)</dd>
+        <dt>통기성</dt><dd>탄산칼슘만<span class="sub">탄산칼슘 있음, 통기성 표기는 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>웰크론헬스케어</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p2">
+      <div class="head"><img class="badge photo" src="img/p27.jpg" alt="오닉 유기농 순면커버 제품 사진" width="52" height="52"><div class="top"><h3>오닉 유기농 순면커버</h3><span class="pill gB">B등급</span></div></div>
+      <p class="say">유기농 순면 커버에 더마테스트 엑설런트를 받았지만, 흡수층에 PE/PP 합성섬유가 들어 있어 B예요. SAP는 없어요.</p>
+      <dl>
+        <dt>겉</dt><dd>순면부직포 (OCS 유기농 혼합 인증, 제품 전체 7% 이상 유기농) + PE/PP 복합섬유 부직포(사이드)</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포(합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 복합섬유 부직포 + 흡수지(펄프) + 면상펄프</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘·산화티탄)</dd>
+        <dt>통기성</dt><dd>탄산칼슘만<span class="sub">탄산칼슘 있음, 방수층 통기성 표기는 없음 (&#x27;통기성 접착 시트&#x27;는 접착제 무늬 설명)</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 엑설런트</dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음 (스마트스토어, 사용자 캡처)</span></dd>
+        <dt>제조·판매</dt><dd>(주)에스에스케이 (판매 쌍용씨앤비)</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p23">
+      <div class="head"><img class="badge photo" src="img/p18.jpg" alt="오드리선 TCF 더블코어 제품 사진" width="52" height="52"><div class="top"><h3>오드리선 TCF 더블코어</h3><span class="pill gS">S등급</span></div></div>
+      <p class="say">커버와 날개는 유기농 순면, 흡수층은 순면 위에 압축 펄프를 겹친 구조예요. 통기성 백시트와 더마테스트 최고 등급을 갖춰 S예요.</p>
+      <dl>
+        <dt>겉</dt><dd>유기농 순면(OCS)</dd>
+        <dt>날개</dt><dd>유기농 순면</dd>
+        <dt>흡수체</dt><dd>1차 유기농 순면 + 2차 천연 압축펄프</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 없음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘)</dd>
+        <dt>통기성</dt><dd>제조사 표기<span class="sub">&#x27;숨쉬는 백시트&#x27; 표방 + 탄산칼슘</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 최고 등급</dd>
+        <dt>표백</dt><dd>TCF (커버·날개·흡수체)</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>제이케이인스퍼레이션</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p13">
+      <div class="head"><img class="badge photo" src="img/p26.jpg" alt="유기농본 본플러스 유기농 순면커버 제품 사진" width="52" height="52"><div class="top"><h3>유기농본 본플러스 유기농 순면커버</h3><span class="pill gB">B등급</span></div></div>
+      <p class="say">커버는 유기농 혼합 인증 순면인데, 흡수층에 SAP(아쿠아키프)와 PE/PP 합성섬유가 함께 들어 있어 B예요. 더마테스트 엑설런트를 받았어요.</p>
+      <dl>
+        <dt>겉</dt><dd>순면부직포 (OCS Blended 유기농 혼합 인증) + PE/PP 복합섬유 부직포</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포 (표지 구성상 합성)</dd>
+        <dt>흡수체</dt><dd>흡수지(펄프) + PE/PP 복합섬유 부직포 + 면상펄프 + 아쿠아키프(폴리아크릴산나트륨)</dd>
+        <dt>SAP</dt><dd>있음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘)</dd>
+        <dt>통기성</dt><dd>탄산칼슘만<span class="sub">방수층 PE 필름에 탄산칼슘은 있지만 &#x27;통기성&#x27; 표기는 없음</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 엑설런트</dd>
+        <dt>표백</dt><dd>완전무염소 표백공법 (면 가공 공정)</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음 (스마트스토어, 사용자 캡처)</span></dd>
+        <dt>제조·판매</dt><dd>(주)제이투엘·(주)코튼창고 판매, 국내 제조</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p33">
+      <div class="head"><img class="badge photo" src="img/p22.jpg" alt="이너시아 더 프리즘 제품 사진" width="52" height="52"><div class="top"><h3>이너시아 더 프리즘</h3><span class="pill gA">A등급</span></div></div>
+      <p class="say">유기농 커버에 흡수체는 순면·펄프·셀룰로오스계 흡수제라 A예요. 방수층은 탄산칼슘이 든 통기성 필름이에요. 날개까지 유기농 순면이에요. 무염소 표백 여부만 확인하지 못했어요.</p>
+      <dl>
+        <dt>겉</dt><dd>면부직포(순면) + 부직포(순면) — 전성분엔 유기농 표기 없음, 제품명은 유기농 순면커버</dd>
+        <dt>날개</dt><dd>유기농 순면 (브랜드스토어 &#x27;커버·날개·1차 흡수체 유기농 순면&#x27; 표기)</dd>
+        <dt>흡수체</dt><dd>유기농 순면 1차 흡수체 + 흡수시트(흡수지·면상펄프·라보셀: 가교 카르복시메틸셀룰로오스나트륨)</dd>
+        <dt>SAP</dt><dd>석유계 SAP 없음<span class="sub">셀룰로오스계 흡수제(가교 CMC나트륨)는 들어 있어요. 역할은 SAP와 비슷하지만 아크릴계가 아니라 따로 구분했어요.</span></dd>
+        <dt>합성섬유</dt><dd>흡수체에 없음</dd>
+        <dt>방수층</dt><dd>통기성 PE 필름 (탄산칼슘)</dd>
+        <dt>통기성</dt><dd>제조사 표기<span class="sub">전성분에 &#x27;폴리에틸렌필름(통기성)&#x27; + 탄산칼슘</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 인증</dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음 (브랜드스토어, 사용자 캡처)</span></dd>
+        <dt>제조·판매</dt><dd>(주)레몬 제조 · (주)이너시아 판매</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p11">
+      <div class="head"><img class="badge photo" src="img/p38.jpg" alt="이브네 무표백 코어 제품 사진" width="52" height="52"><div class="top"><h3>이브네 무표백 코어</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">&#x27;무표백&#x27; 제품이지만 무표백은 흡수층 펄프 이야기예요. 피부에 닿는 커버와 흡수층에 PE/PP 합성섬유가 있어 D예요. SAP는 없고 더마테스트 엑설런트를 받았어요.</p>
+      <dl>
+        <dt>겉</dt><dd>PE/PP 복합섬유 부직포 2종 (합성)</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포 (표지 구성상 합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 복합섬유 부직포 + 흡수지(펄프) + 무표백 면상펄프</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘·산화티탄)</dd>
+        <dt>통기성</dt><dd>탄산칼슘만<span class="sub">탄산칼슘 있음, 통기성 표기는 없음 (컬리 전성분)</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 엑설런트</dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음 (컬리, 사용자 캡처)</span></dd>
+        <dt>제조·판매</dt><dd>(주)킨도 판매 · (주)에스에스케이 제조</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p17">
+      <div class="head"><img class="badge photo" src="img/p43.jpg" alt="잇츠미 퓨어 제품 사진" width="52" height="52"><div class="top"><h3>잇츠미 퓨어</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">포장에는 &#x27;순면감촉&#x27;이라고 쓰여 있지만 커버는 PE/PP 합성섬유 부직포예요. 흡수층에도 합성섬유와 SAP(폴리아크릴산나트륨)가 있어 D예요.</p>
+      <dl>
+        <dt>겉</dt><dd>PE/PP 복합섬유 부직포 2종 (합성) — 포장 &#x27;순면감촉&#x27;은 촉감 표현</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포 (표지 구성상 합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 복합섬유 부직포 + 흡수지(펄프) + 면상펄프 + 폴리아크릴산나트륨(SAP)</dd>
+        <dt>SAP</dt><dd>있음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘·산화티탄)</dd>
+        <dt>통기성</dt><dd>탄산칼슘만<span class="sub">탄산칼슘 있음, 통기성 표기는 없음 (브랜드스토어 전성분)</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음 (브랜드스토어, 사용자 캡처)</span></dd>
+        <dt>제조·판매</dt><dd>(주)에스에스케이 (대한민국)</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p26">
+      <div class="head"><img class="badge photo" src="img/p20.jpg" alt="잇츠미 프리미엄 유기농 제품 사진" width="52" height="52"><div class="top"><h3>잇츠미 프리미엄 유기농</h3><span class="pill gA">A등급</span></div></div>
+      <p class="say">전성분상 겉은 순면이고 흡수층은 순면과 펄프로 SAP·합성섬유가 없어 A예요. 더마테스트 엑설런트를 받았고, 완전무염소 표백은 커버에 표기돼 있어요. 날개가 유기농인지와 방수층 통기성은 확인하지 못했어요.</p>
+      <dl>
+        <dt>겉</dt><dd>순면부직포 2종 (제품명은 유기농)</dd>
+        <dt>날개</dt><dd>순면으로 보임 (표지가 순면부직포 2종) — 유기농 여부 미확인</dd>
+        <dt>흡수체</dt><dd>흡수지(펄프) + 면상펄프(순면)</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 없음</dd>
+        <dt>방수층</dt><dd>PE 필름(탄산칼슘)</dd>
+        <dt>통기성</dt><dd>탄산칼슘만<span class="sub">탄산칼슘 있음, 통기성 표기는 없음</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 엑설런트 (2024)</dd>
+        <dt>표백</dt><dd>TCF(완전무염소) 순면커버 — 커버만</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>코리아하이진피앤이 (제조 에스에스케이)</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p6">
+      <div class="head"><img class="badge photo" src="img/p42.jpg" alt="좋은느낌 센서티브스킨 날개형 제품 사진" width="52" height="52"><div class="top"><h3>좋은느낌 센서티브스킨 날개형</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">판매처 표시사항상 표지가 폴리에스테르·PE 복합섬유 부직포예요. SAP는 없어요.</p>
+      <dl>
+        <dt>겉</dt><dd>폴리에스테르·PE 복합섬유 부직포(합성)</dd>
+        <dt>날개</dt><dd>PP 부직포(합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포 + 흡수지(펄프) + 면상펄프</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(산화티탄)</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">탄산칼슘·통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">표시사항에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>유한킴벌리</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p10">
+      <div class="head"><img class="badge photo" src="img/p01.jpg" alt="좋은느낌 오리지널 울트라날개 제품 사진" width="52" height="52"><div class="top"><h3>좋은느낌 오리지널 울트라날개</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">표지가 PE/PP 복합섬유 부직포라 D예요. 흡수층에도 같은 계열 부직포가 섞여 있어요.</p>
+      <dl>
+        <dt>겉</dt><dd>PE/PP 복합섬유 부직포</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포 + 흡수지(펄프) + 면상펄프</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>유한킴벌리</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p1">
+      <div class="head"><img class="badge photo" src="img/p02.jpg" alt="좋은느낌 유기농 순면커버 맥시슬림 제품 사진" width="52" height="52"><div class="top"><h3>좋은느낌 유기농 순면커버 맥시슬림</h3><span class="pill gB">B등급</span></div></div>
+      <p class="say">유기농 순면 표지 아래 흡수층에 PE/PP 부직포가 쓰여 B예요. 더마테스트 결과는 있어요.</p>
+      <dl>
+        <dt>겉</dt><dd>순면부직포 (유기농 100% 순면커버, 양옆 날개 제외)</dd>
+        <dt>날개</dt><dd>폴리프로필렌 부직포(합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 복합섬유 부직포(산화티탄) + 흡수지(펄프) + 면상펄프</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(산화티탄)</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">방수층 PE 필름(산화티탄)에 탄산칼슘·통기성 표기 없음 (스마트스토어 전성분)</span></dd>
+        <dt>피부자극</dt><dd>더마테스트 엑설런트 (2017, 탑시트)</dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">소재 목록에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>유한킴벌리</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p21">
+      <div class="head"><img class="badge photo" src="img/p03.jpg" alt="좋은느낌 좋은순면 슬림날개 제품 사진" width="52" height="52"><div class="top"><h3>좋은느낌 좋은순면 슬림날개</h3><span class="pill gC">C등급</span></div></div>
+      <p class="say">겉이 일반 순면이에요(유기농 아님).</p>
+      <dl>
+        <dt>겉</dt><dd>순면 부직포</dd>
+        <dt>날개</dt><dd>폴리프로필렌 부직포(합성)</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포(구연산 방취) + 면상펄프 + 흡수지</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">향료·한방 없음 (방취제로 구연산 사용)</span></dd>
+        <dt>제조·판매</dt><dd>유한킴벌리</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p35">
+      <div class="head"><img class="badge photo" src="img/p04.jpg" alt="좋은느낌 라네이처 시그니처 울트라슬림 제품 사진" width="52" height="52"><div class="top"><h3>좋은느낌 라네이처 시그니처 울트라슬림</h3><span class="pill gA">A등급</span></div></div>
+      <p class="say">유기농 커버에 흡수체가 펄프뿐이에요. 피부자극 시험 자료는 못 찾았어요.</p>
+      <dl>
+        <dt>겉</dt><dd>유기농 순면 커버</dd>
+        <dt>날개</dt><dd>유기농 면</dd>
+        <dt>흡수체</dt><dd>펄프 부직포 2종(면상펄프·펄프) — 합성섬유 없음</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 없음</dd>
+        <dt>방수층</dt><dd>바이오매스 PE 필름</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">소재 목록에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>유한킴벌리</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p25">
+      <div class="head"><img class="badge photo" src="img/p15.jpg" alt="콜만 유기농 패드 제품 사진" width="52" height="52"><div class="top"><h3>콜만 유기농 패드</h3><span class="pill gA">A등급</span></div></div>
+      <p class="say">겉·날개·흡수체가 모두 순면 면직물이고 피부 저자극 임상도 있어요. 방수층 통기성 표기가 없어서 A예요.</p>
+      <dl>
+        <dt>겉</dt><dd>유기농 순면 면직물</dd>
+        <dt>날개</dt><dd>유기농 순면 (브랜드스토어 표기)</dd>
+        <dt>흡수체</dt><dd>유기농 순면 면직물 1·2차 (펄프 없음)</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 없음</dd>
+        <dt>방수층</dt><dd>바이오폴리필름 (폴리에스테르·전분)</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">&#x27;독보적 통기성&#x27;은 순면 층·식물성 방수층의 공기층 설명이고, 방수 필름에 탄산칼슘이 없어 필름 통기성 근거는 못 찾음</span></dd>
+        <dt>피부자극</dt><dd>피부 저자극 임상 (200명, 산부인과 전문의 관리)</dd>
+        <dt>표백</dt><dd>염소계 표백 안 함(커버·흡수체), 완전무염소(TCF)인지는 표기 없음</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분이 면직물·바이오필름·접착제뿐</span></dd>
+        <dt>제조·판매</dt><dd>Corman (이탈리아)</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p31">
+      <div class="head"><img class="badge photo" src="img/p23.jpg" alt="하얀하얀 순면커버 순면흡수체 제품 사진" width="52" height="52"><div class="top"><h3>하얀하얀 순면커버 순면흡수체</h3><span class="pill gA">A등급</span></div></div>
+      <p class="say">유기농 커버에 이중 순면 흡수층과 통기성 필름, 더마테스트, 완전무염소 표백까지 갖췄어요. 날개·샘방지선이 PE/폴리에스터 부직포라 S가 아닌 A예요.</p>
+      <dl>
+        <dt>겉</dt><dd>유기농 순면(OCS 100)</dd>
+        <dt>날개</dt><dd>PE/폴리에스터 부직포(합성, &#x27;더마소프트 원단&#x27;)</dd>
+        <dt>흡수체</dt><dd>이중 순면 흡수체 (SAP·펄프 없음)</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 없음</dd>
+        <dt>방수층</dt><dd>통기성 PE 필름(탄산칼슘)</dd>
+        <dt>통기성</dt><dd>제조사 표기<span class="sub">&#x27;통기성&#x27; 표기 + 탄산칼슘</span></dd>
+        <dt>피부자극</dt><dd>독일 더마테스트</dd>
+        <dt>표백</dt><dd>TCF(완전무염소) 산소계 표백</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>위드나</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p34">
+      <div class="head"><img class="badge photo" src="img/p36.jpg" alt="해피문데이 유기농 순면커버 날개형 제품 사진" width="52" height="52"><div class="top"><h3>해피문데이 유기농 순면커버 날개형</h3><span class="pill gB">B등급</span></div></div>
+      <p class="say">식약처 허가 원료상 커버는 면부직포이고, 흡수층에 고분자흡수시트(SAP)가 있어요. 그 밖의 부직포는 소재가 적혀 있지 않아요.</p>
+      <dl>
+        <dt>겉</dt><dd>면부직포 + 부직포(소재 미기재)</dd>
+        <dt>날개</dt><dd>유기농 순면 (상세페이지 &#x27;날개까지 유기농 순면커버&#x27; 표기, 사용자 확인)</dd>
+        <dt>흡수체</dt><dd>부직포(소재 미기재) + 고분자흡수시트</dd>
+        <dt>SAP</dt><dd>있음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 <span class="todo">확인 필요</span></dd>
+        <dt>방수층</dt><dd>PE 필름</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd>탑시트 산소계 표백 (흡수체는 표기 없음)</dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">식약처 허가 원료에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>(주)볼디</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p20">
+      <div class="head"><img class="badge photo" src="img/p05.jpg" alt="화이트 수퍼흡수 제품 사진" width="52" height="52"><div class="top"><h3>화이트 수퍼흡수</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">표지가 PE/PP 복합섬유 부직포라 D예요. SAP 없이 펄프와 부직포로 흡수해요.</p>
+      <dl>
+        <dt>겉</dt><dd>PE/PP 복합섬유 부직포</dd>
+        <dt>날개</dt><dd>PE/PP 복합섬유 부직포</dd>
+        <dt>흡수체</dt><dd>펄프 + PE/PP 혼합 부직포</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">전성분에 향료·한방 없음</span></dd>
+        <dt>제조·판매</dt><dd>유한킴벌리</dd>
+      </dl>
+    </article>
+
+    <article class="card item" id="p7">
+      <div class="head"><img class="badge photo" src="img/p06.jpg" alt="화이트 올데이드라이 제품 사진" width="52" height="52"><div class="top"><h3>화이트 올데이드라이</h3><span class="pill gD">D등급</span></div></div>
+      <p class="say">표지가 폴리에스테르·PE 복합섬유 부직포라 D예요. 방수 필름에는 청색 색소가 들어가요.</p>
+      <dl>
+        <dt>겉</dt><dd>폴리에스테르/PE 복합섬유 부직포</dd>
+        <dt>날개</dt><dd>폴리프로필렌 부직포</dd>
+        <dt>흡수체</dt><dd>PE/PP 부직포 + PP 부직포 + 면상펄프 + 펄프 부직포</dd>
+        <dt>SAP</dt><dd>없음</dd>
+        <dt>합성섬유</dt><dd>흡수체에 있음</dd>
+        <dt>방수층</dt><dd>PE 필름(청색 색소)</dd>
+        <dt>통기성</dt><dd>표기 없음<span class="sub">통기성 표기 없음</span></dd>
+        <dt>피부자극</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>표백</dt><dd><span class="todo">확인 필요</span></dd>
+        <dt>향료·한방</dt><dd>없음<span class="sub">향료·한방 없음 (방수층에 청색 색소)</span></dd>
+        <dt>제조·판매</dt><dd>유한킴벌리</dd>
+      </dl>
+    </article>
+
+  </div>
+</section>
+
+<section id="pick">
+  <div class="pick stack">
+    <div>
+      <p class="eyebrow">약사 엄마의 선택</p>
+      <h2>겉부터 흡수체까지 유기농 순면, 저스트마이데이</h2>
+    </div>
+    <p>피부에 닿는 <b>겉과 날개</b>, 그리고 <b>흡수층까지 유기농 순면</b>(1·2차 순면 사이에 천연 유래 펄프)이에요. 흡수체에 <b>SAP와 합성섬유가 없고</b>, 방수층은 <b>통기성 방수층</b>이에요. <b>병원 임상</b>과 <b>피부 저자극 테스트 엑설런트</b> 결과도 있어요.</p>
+    <dl class="specs">
+      <div><dt>등급</dt><dd>S등급</dd></div>
+      <div><dt>겉·날개</dt><dd>유기농 순면 (OCS 100)</dd></div>
+      <div><dt>흡수체</dt><dd>유기농 순면 1·2차 + 천연 유래 펄프</dd></div>
+      <div><dt>SAP</dt><dd>없음</dd></div>
+      <div><dt>방수층</dt><dd>통기성 방수층</dd></div>
+      <div><dt>향료·한방</dt><dd>없음</dd></div>
+      <div class="wide"><dt>표백</dt><dd>무염소 표백 (커버·흡수체)</dd></div>
+      <div class="wide"><dt>피부자극 시험</dt><dd>분당서울대병원 임상 + 피부 저자극 테스트 엑설런트</dd></div>
+    </dl>
+    <a class="cta" href="https://onlon.kr/surl/P/80" target="_blank" rel="noopener"><img class="cta-img" src="img/p21.jpg" alt="" width="48" height="48"><span>저스트마이데이 구매하러 가기</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="card stack">
+    <h3>더 궁금한 점이 있다면</h3>
+    <p>정리본에서 더 궁금한 내용이 있으시거나, 건강 영양 상담이 필요하시다면 아래 버튼을 눌러 카톡채널로 오시면 됩니다 😊 DM은 누락이 많습니다 😭</p>
+    <a class="btn kakao" href="https://pf.kakao.com/_zlIPn/chat" target="_blank" rel="noopener">카톡채널로 문의하기</a>
+  </div>
+  <p class="sign">약사 엄마의 생리대 정리본 · 2026년 11월 공개 전성분·판매처 정보 기준<br>리뉴얼되면 성분이 바뀔 수 있으니 포장 뒷면도 함께 확인하세요.</p>
+</footer>
+
+</div>
+</body>
+</html>
