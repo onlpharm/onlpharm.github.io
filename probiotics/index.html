@@ -139,7 +139,8 @@ nav a.go{background:var(--pick);border-color:var(--pick);color:#fff}
 .card > p{font-size:14.5px;color:var(--ink-soft);margin-top:4px}
 .plist{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
 .plist li{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center}
-.is-pick > img.badge{border-color:var(--pick);box-shadow:0 0 0 1px var(--pick)}
+.plink{display:block;border-radius:12px}
+.is-pick > .plink > img.badge{border-color:var(--pick);box-shadow:0 0 0 1px var(--pick)}
 .pname{font-weight:700;line-height:1.4}
 .jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .jump a{display:inline-block;padding:8px 14px;border:1px solid var(--pick);border-radius:999px;background:var(--card);color:var(--pick);font-size:14px;font-weight:600;text-decoration:none;line-height:1.4}
@@ -162,9 +163,9 @@ nav a.go{background:var(--pick);border-color:var(--pick);color:#fff}
       <h3>감기에 자주 걸리고 아토피가 걱정된다면. (The Real LGG가 들어있어요)</h3>
       <p>표에서 감기와 아토피 연구 데이터가 모두 ○인 제품이에요. 추천 제품을 맨 위에, 나머지는 표 순서대로 뒀어요.</p>
       <ul class="plist">
-        <li class="is-pick"><img class="badge photo" src="img/p1.jpg" alt="베투키 엘키즈 유산균 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p1">베투키 엘키즈</a><span class="tag">약사 엄마 추천</span></div><div class="pmeta">감기 ○ · 아토피 ○ · 보장균수 100억 · 8종</div></div></li>
-        <li><img class="badge photo" src="img/p5.jpg" alt="컬처렐 키즈패킷 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p5">컬처렐 키즈패킷</a></div><div class="pmeta">감기 ○ · 아토피 ○ · 보장균수 50억 · 1종</div></div></li>
-        <li><img class="badge photo" src="img/p6.jpg" alt="셀티아이키즈 · 셀티아이키즈 스텝2 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p6">셀티아이키즈 · 스텝2</a></div><div class="pmeta">감기 ○ · 아토피 ○ · 보장균수 키즈 100억 · 스텝2 60억 · 5종</div></div></li>
+        <li class="is-pick"><a class="plink" href="#p1" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p1.jpg" alt="베투키 엘키즈 유산균 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p1">베투키 엘키즈</a><span class="tag">약사 엄마 추천</span></div><div class="pmeta">감기 ○ · 아토피 ○ · 보장균수 100억 · 8종</div></div></li>
+        <li><a class="plink" href="#p5" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p5.jpg" alt="컬처렐 키즈패킷 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p5">컬처렐 키즈패킷</a></div><div class="pmeta">감기 ○ · 아토피 ○ · 보장균수 50억 · 1종</div></div></li>
+        <li><a class="plink" href="#p6" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p6.jpg" alt="셀티아이키즈 · 셀티아이키즈 스텝2 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p6">셀티아이키즈 · 스텝2</a></div><div class="pmeta">감기 ○ · 아토피 ○ · 보장균수 키즈 100억 · 스텝2 60억 · 5종</div></div></li>
       </ul>
     </div>
 
@@ -172,12 +173,12 @@ nav a.go{background:var(--pick);border-color:var(--pick);color:#fff}
       <h3>배변이 원활하지 않아요</h3>
       <p>배변 연구 데이터가 ○인 제품을 먼저, △인 제품을 그 다음에 표 순서대로 뒀어요.</p>
       <ul class="plist">
-        <li class="is-pick"><img class="badge photo" src="img/p1.jpg" alt="베투키 엘키즈 유산균 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p1">베투키 엘키즈</a><span class="tag">약사 엄마 추천</span></div><div class="pmeta">배변 ○ · 보장균수 100억 · 8종</div></div></li>
-        <li><img class="badge photo" src="img/p5.jpg" alt="컬처렐 키즈패킷 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p5">컬처렐 키즈패킷</a></div><div class="pmeta">배변 ○ · 보장균수 50억 · 1종</div></div></li>
-        <li><img class="badge photo" src="img/p3.jpg" alt="비오비타 베베 · 비오비타 키즈 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p3">비오비타 베베 · 키즈</a></div><div class="pmeta">배변 △ · 보장균수 확인안됨 · 5종/7종</div></div></li>
-        <li><img class="badge photo" src="img/p6.jpg" alt="셀티아이키즈 · 셀티아이키즈 스텝2 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p6">셀티아이키즈 · 스텝2</a></div><div class="pmeta">배변 △ · 보장균수 키즈 100억 · 스텝2 60억 · 5종</div></div></li>
-        <li><img class="badge photo" src="img/p7.jpg" alt="드시모네 키즈 스텝1 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p7">드시모네 키즈 스텝1</a></div><div class="pmeta">배변 △ · 보장균수 200억 · 8종</div></div></li>
-        <li><img class="badge photo" src="img/p8.jpg" alt="드시모네 키즈 프리미엄 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p8">드시모네 키즈 프리미엄</a></div><div class="pmeta">배변 △ · 보장균수 1000억 · 8종</div></div></li>
+        <li class="is-pick"><a class="plink" href="#p1" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p1.jpg" alt="베투키 엘키즈 유산균 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p1">베투키 엘키즈</a><span class="tag">약사 엄마 추천</span></div><div class="pmeta">배변 ○ · 보장균수 100억 · 8종</div></div></li>
+        <li><a class="plink" href="#p5" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p5.jpg" alt="컬처렐 키즈패킷 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p5">컬처렐 키즈패킷</a></div><div class="pmeta">배변 ○ · 보장균수 50억 · 1종</div></div></li>
+        <li><a class="plink" href="#p3" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p3.jpg" alt="비오비타 베베 · 비오비타 키즈 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p3">비오비타 베베 · 키즈</a></div><div class="pmeta">배변 △ · 보장균수 확인안됨 · 5종/7종</div></div></li>
+        <li><a class="plink" href="#p6" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p6.jpg" alt="셀티아이키즈 · 셀티아이키즈 스텝2 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p6">셀티아이키즈 · 스텝2</a></div><div class="pmeta">배변 △ · 보장균수 키즈 100억 · 스텝2 60억 · 5종</div></div></li>
+        <li><a class="plink" href="#p7" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p7.jpg" alt="드시모네 키즈 스텝1 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p7">드시모네 키즈 스텝1</a></div><div class="pmeta">배변 △ · 보장균수 200억 · 8종</div></div></li>
+        <li><a class="plink" href="#p8" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p8.jpg" alt="드시모네 키즈 프리미엄 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p8">드시모네 키즈 프리미엄</a></div><div class="pmeta">배변 △ · 보장균수 1000억 · 8종</div></div></li>
       </ul>
     </div>
 
@@ -185,8 +186,8 @@ nav a.go{background:var(--pick);border-color:var(--pick);color:#fff}
       <h3>염증성 장질환(파우치염, 궤양성 대장염)이 있다면</h3>
       <p>표에서 장질환 환자 대상 연구 데이터가 ○인 제품이에요. 배변(설사, 변비)은 따로 봤어요.</p>
       <ul class="plist">
-        <li><img class="badge photo" src="img/p7.jpg" alt="드시모네 키즈 스텝1 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p7">드시모네 키즈 스텝1</a></div><div class="pmeta">장질환 ○ · 성인 과민성 대장, 크론병·파우치염·궤양성 대장염 연구(포뮬레이션 전체로 진행) · 보장균수 200억 · 8종</div></div></li>
-        <li><img class="badge photo" src="img/p8.jpg" alt="드시모네 키즈 프리미엄 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p8">드시모네 키즈 프리미엄</a></div><div class="pmeta">장질환 ○ · 스텝1과 같은 포뮬레이션 · 보장균수 1000억 · 8종</div></div></li>
+        <li><a class="plink" href="#p7" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p7.jpg" alt="드시모네 키즈 스텝1 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p7">드시모네 키즈 스텝1</a></div><div class="pmeta">장질환 ○ · 성인 과민성 대장, 크론병·파우치염·궤양성 대장염 연구(포뮬레이션 전체로 진행) · 보장균수 200억 · 8종</div></div></li>
+        <li><a class="plink" href="#p8" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p8.jpg" alt="드시모네 키즈 프리미엄 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p8">드시모네 키즈 프리미엄</a></div><div class="pmeta">장질환 ○ · 스텝1과 같은 포뮬레이션 · 보장균수 1000억 · 8종</div></div></li>
       </ul>
     </div>
 
@@ -194,8 +195,8 @@ nav a.go{background:var(--pick);border-color:var(--pick);color:#fff}
       <h3>유당불내증·우유알러지가 있어요</h3>
       <p>표의 추천 대상과 요약에 유당 관련 내용이 적힌 제품이에요.</p>
       <ul class="plist">
-        <li><img class="badge photo" src="img/p6.jpg" alt="셀티아이키즈 · 셀티아이키즈 스텝2 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p6">셀티아이키즈 · 스텝2</a></div><div class="pmeta">배양 단계에서 우유, 유당을 사용하지 않아 유당, 카제인 없음 · 냉장보관</div></div></li>
-        <li><img class="badge photo" src="img/p9.jpg" alt="VSL#3 키즈 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p9">VSL#3 키즈</a></div><div class="pmeta">유당, 글루텐 FREE · <mark>수크랄로스</mark> 함유</div></div></li>
+        <li><a class="plink" href="#p6" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p6.jpg" alt="셀티아이키즈 · 셀티아이키즈 스텝2 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p6">셀티아이키즈 · 스텝2</a></div><div class="pmeta">배양 단계에서 우유, 유당을 사용하지 않아 유당, 카제인 없음 · 냉장보관</div></div></li>
+        <li><a class="plink" href="#p9" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p9.jpg" alt="VSL#3 키즈 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p9">VSL#3 키즈</a></div><div class="pmeta">유당, 글루텐 FREE · <mark>수크랄로스</mark> 함유</div></div></li>
       </ul>
     </div>
 
@@ -203,9 +204,9 @@ nav a.go{background:var(--pick);border-color:var(--pick);color:#fff}
       <h3>가볍게, 보조 목적으로 먹이고 싶어요</h3>
       <p>추천 대상이 ‘건강 유지, 보조 목적으로 가볍게’인 제품이에요. 표 순서대로 뒀어요.</p>
       <ul class="plist">
-        <li><img class="badge photo" src="img/p2.jpg" alt="락토핏 베베 · 락토핏 키즈 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p2">락토핏 베베 · 키즈</a></div><div class="pmeta">보장균수 20억 · 6종 · 베베 11,450원 · 키즈 12,450원</div></div></li>
-        <li><img class="badge photo" src="img/p3.jpg" alt="비오비타 베베 · 비오비타 키즈 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p3">비오비타 베베 · 키즈</a></div><div class="pmeta">보장균수 확인안됨 · 5종/7종 · 19,000원</div></div></li>
-        <li><img class="badge photo" src="img/p4.jpg" alt="락피도 키즈플러스 제품 사진" width="52" height="52"><div><div class="pname"><a class="rowlink" href="#p4">락피도 키즈플러스</a></div><div class="pmeta">보장균수 10억 · 12종 · 37,000원</div></div></li>
+        <li><a class="plink" href="#p2" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p2.jpg" alt="락토핏 베베 · 락토핏 키즈 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p2">락토핏 베베 · 키즈</a></div><div class="pmeta">보장균수 20억 · 6종 · 베베 11,450원 · 키즈 12,450원</div></div></li>
+        <li><a class="plink" href="#p3" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p3.jpg" alt="비오비타 베베 · 비오비타 키즈 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p3">비오비타 베베 · 키즈</a></div><div class="pmeta">보장균수 확인안됨 · 5종/7종 · 19,000원</div></div></li>
+        <li><a class="plink" href="#p4" tabindex="-1" aria-hidden="true"><img class="badge photo" src="img/p4.jpg" alt="락피도 키즈플러스 제품 사진" width="52" height="52"></a><div><div class="pname"><a class="rowlink" href="#p4">락피도 키즈플러스</a></div><div class="pmeta">보장균수 10억 · 12종 · 37,000원</div></div></li>
       </ul>
     </div>
 
